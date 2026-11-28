@@ -738,5 +738,22 @@
   },
   "unit": null,
   "updated": "2026-11-28"
+ },
+ {
+  "id": "1b9e9e5f-a08",
+  "name": "Popeyes 5 piece tenders",
+  "base": "g",
+  "per100": {
+   "kcal": 375,
+   "fat": 13.5,
+   "satfat": 0,
+   "carbs": 7.5,
+   "sugars": 8,
+   "fibre": 0,
+   "protein": 57.3,
+   "salt": 0
+  },
+  "unit": null,
+  "updated": "2026-11-28"
  }
 ]
