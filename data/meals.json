@@ -717,5 +717,18 @@
     "qty": 600
    }
   ]
+ },
+ {
+  "id": "8c6814f2-a67",
+  "name": "Popeyes 5 piece",
+  "items": [
+   {
+    "ing": "1b9e9e5f-a08",
+    "name": "Popeyes 5 piece tenders",
+    "g": 100,
+    "mode": "g",
+    "qty": 100
+   }
+  ]
  }
 ]
