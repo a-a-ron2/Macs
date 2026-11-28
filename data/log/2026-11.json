@@ -557,6 +557,33 @@
      }
     }
    ]
+  },
+  {
+   "id": "f123f9f0-2d8",
+   "slot": "Dinner",
+   "title": "M&S strawberry trifle",
+   "time": "19:13",
+   "mealId": "bfc3452f-859",
+   "items": [
+    {
+     "ing": "2fbb8471-4ae",
+     "name": "M&S Trifle",
+     "g": 600,
+     "mode": "g",
+     "qty": 600,
+     "label": "600g",
+     "n": {
+      "kcal": 924,
+      "fat": 43.8,
+      "satfat": 26.4,
+      "carbs": 114.6,
+      "sugars": 73.8,
+      "fibre": 3.6,
+      "protein": 16.2,
+      "salt": 1.08
+     }
+    }
+   ]
   }
  ]
 }
