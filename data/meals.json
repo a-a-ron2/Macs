@@ -704,5 +704,18 @@
     "qty": 100
    }
   ]
+ },
+ {
+  "id": "bfc3452f-859",
+  "name": "M&S strawberry trifle",
+  "items": [
+   {
+    "ing": "2fbb8471-4ae",
+    "name": "M&S Trifle",
+    "g": 600,
+    "mode": "g",
+    "qty": 600
+   }
+  ]
  }
 ]
