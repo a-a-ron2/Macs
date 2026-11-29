@@ -1017,6 +1017,50 @@
      }
     }
    ]
+  },
+  {
+   "id": "5c4cbcef-b7b",
+   "slot": "Dinner",
+   "title": "Decaf Coffee",
+   "time": "19:41",
+   "items": [
+    {
+     "ing": "ae23fcfe-451",
+     "name": "Whole Milk Sains",
+     "g": 300,
+     "mode": "g",
+     "qty": 300,
+     "label": "300ml",
+     "n": {
+      "kcal": 198,
+      "fat": 11.1,
+      "satfat": 7.2,
+      "carbs": 14.1,
+      "sugars": 14.1,
+      "fibre": 0,
+      "protein": 10.5,
+      "salt": 0.33
+     }
+    },
+    {
+     "ing": "1e01de1e-1fd",
+     "name": "Condensed milk",
+     "g": 50,
+     "mode": "g",
+     "qty": 50,
+     "label": "50g",
+     "n": {
+      "kcal": 161,
+      "fat": 4,
+      "satfat": 0,
+      "carbs": 27.5,
+      "sugars": 0,
+      "fibre": 0,
+      "protein": 3.75,
+      "salt": 0
+     }
+    }
+   ]
   }
  ]
 }
