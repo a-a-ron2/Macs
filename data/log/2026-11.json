@@ -658,6 +658,50 @@
      }
     }
    ]
+  },
+  {
+   "id": "247aa342-84c",
+   "slot": "Dinner",
+   "title": "",
+   "time": "19:38",
+   "items": [
+    {
+     "ing": "aa505fb0-b02",
+     "name": "35g Protein shake",
+     "g": 100,
+     "mode": "g",
+     "qty": 100,
+     "label": "100g",
+     "n": {
+      "kcal": 215,
+      "fat": 0.7,
+      "satfat": 0.3,
+      "carbs": 17.2,
+      "sugars": 17.2,
+      "fibre": 0,
+      "protein": 35,
+      "salt": 0.36
+     }
+    },
+    {
+     "ing": "582b712f-9fa",
+     "name": "Sains Pain Au Raisin",
+     "g": 100,
+     "mode": "g",
+     "qty": 100,
+     "label": "100g",
+     "n": {
+      "kcal": 284,
+      "fat": 10.7,
+      "satfat": 7.1,
+      "carbs": 40.1,
+      "sugars": 16.2,
+      "fibre": 1.7,
+      "protein": 6,
+      "salt": 0.7
+     }
+    }
+   ]
   }
  ]
 }
