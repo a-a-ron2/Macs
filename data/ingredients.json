@@ -772,5 +772,22 @@
   },
   "unit": null,
   "updated": "2026-11-29"
+ },
+ {
+  "id": "582b712f-9fa",
+  "name": "Sains Pain Au Raisin",
+  "base": "g",
+  "per100": {
+   "kcal": 284,
+   "fat": 10.7,
+   "satfat": 7.1,
+   "carbs": 40.1,
+   "sugars": 16.2,
+   "fibre": 1.7,
+   "protein": 6,
+   "salt": 0.7
+  },
+  "unit": null,
+  "updated": "2026-11-29"
  }
 ]
