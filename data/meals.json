@@ -730,5 +730,25 @@
     "qty": 100
    }
   ]
+ },
+ {
+  "id": "83414eed-82e",
+  "name": "Small Coffee",
+  "items": [
+   {
+    "ing": "ae23fcfe-451",
+    "name": "Whole Milk Sains",
+    "g": 200,
+    "mode": "g",
+    "qty": 200
+   },
+   {
+    "ing": "1e01de1e-1fd",
+    "name": "Condensed milk",
+    "g": 15,
+    "mode": "g",
+    "qty": 15
+   }
+  ]
  }
 ]
