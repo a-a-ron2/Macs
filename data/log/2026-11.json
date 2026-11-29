@@ -612,5 +612,52 @@
     }
    ]
   }
+ ],
+ "2026-11-29": [
+  {
+   "id": "92ddc950-d68",
+   "slot": "Lunch",
+   "title": "Small Coffee",
+   "time": "12:05",
+   "mealId": "83414eed-82e",
+   "items": [
+    {
+     "ing": "ae23fcfe-451",
+     "name": "Whole Milk Sains",
+     "g": 200,
+     "mode": "g",
+     "qty": 200,
+     "label": "200ml",
+     "n": {
+      "kcal": 132,
+      "fat": 7.4,
+      "satfat": 4.8,
+      "carbs": 9.4,
+      "sugars": 9.4,
+      "fibre": 0,
+      "protein": 7,
+      "salt": 0.22
+     }
+    },
+    {
+     "ing": "1e01de1e-1fd",
+     "name": "Condensed milk",
+     "g": 15,
+     "mode": "g",
+     "qty": 15,
+     "label": "15g",
+     "n": {
+      "kcal": 48.3,
+      "fat": 1.2,
+      "satfat": 0,
+      "carbs": 8.25,
+      "sugars": 0,
+      "fibre": 0,
+      "protein": 1.125,
+      "salt": 0
+     }
+    }
+   ]
+  }
  ]
 }
