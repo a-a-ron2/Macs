@@ -1027,19 +1027,19 @@
     {
      "ing": "ae23fcfe-451",
      "name": "Whole Milk Sains",
-     "g": 300,
+     "g": 250,
      "mode": "g",
-     "qty": 300,
-     "label": "300ml",
+     "qty": 250,
+     "label": "250ml",
      "n": {
-      "kcal": 198,
-      "fat": 11.1,
-      "satfat": 7.2,
-      "carbs": 14.1,
-      "sugars": 14.1,
+      "kcal": 165,
+      "fat": 9.25,
+      "satfat": 6,
+      "carbs": 11.75,
+      "sugars": 11.75,
       "fibre": 0,
-      "protein": 10.5,
-      "salt": 0.33
+      "protein": 8.75,
+      "salt": 0.275
      }
     },
     {
