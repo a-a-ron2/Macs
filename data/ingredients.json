@@ -789,5 +789,22 @@
   },
   "unit": null,
   "updated": "2026-11-29"
+ },
+ {
+  "id": "aa505fb0-b02",
+  "name": "35g Protein shake",
+  "base": "g",
+  "per100": {
+   "kcal": 215,
+   "fat": 0.7,
+   "satfat": 0.3,
+   "carbs": 17.2,
+   "sugars": 17.2,
+   "fibre": 0,
+   "protein": 35,
+   "salt": 0.36
+  },
+  "unit": null,
+  "updated": "2026-11-29"
  }
 ]
