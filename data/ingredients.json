@@ -806,5 +806,22 @@
   },
   "unit": null,
   "updated": "2026-11-29"
+ },
+ {
+  "id": "8b17ec9b-6ff",
+  "name": "Nescafé Latte",
+  "base": "g",
+  "per100": {
+   "kcal": 75,
+   "fat": 2.2,
+   "satfat": 1.9,
+   "carbs": 11.4,
+   "sugars": 7,
+   "fibre": 0.5,
+   "protein": 1.9,
+   "salt": 0.26
+  },
+  "unit": null,
+  "updated": "2026-11-30"
  }
 ]
