@@ -1378,6 +1378,50 @@
      }
     }
    ]
+  },
+  {
+   "id": "13bd2557-1c6",
+   "slot": "Dinner",
+   "title": "",
+   "time": "18:54",
+   "items": [
+    {
+     "ing": "582b712f-9fa",
+     "name": "Sains Pain Au Raisin",
+     "g": 100,
+     "mode": "g",
+     "qty": 100,
+     "label": "100g",
+     "n": {
+      "kcal": 284,
+      "fat": 10.7,
+      "satfat": 7.1,
+      "carbs": 40.1,
+      "sugars": 16.2,
+      "fibre": 1.7,
+      "protein": 6,
+      "salt": 0.7
+     }
+    },
+    {
+     "ing": "8b17ec9b-6ff",
+     "name": "Nescafé Latte",
+     "g": 100,
+     "mode": "g",
+     "qty": 100,
+     "label": "100g",
+     "n": {
+      "kcal": 75,
+      "fat": 2.2,
+      "satfat": 1.9,
+      "carbs": 11.4,
+      "sugars": 7,
+      "fibre": 0.5,
+      "protein": 1.9,
+      "salt": 0.26
+     }
+    }
+   ]
   }
  ]
 }
