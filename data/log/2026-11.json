@@ -1422,6 +1422,231 @@
      }
     }
    ]
+  },
+  {
+   "id": "11bb3098-475",
+   "slot": "Dinner",
+   "title": "Chicken Pasta",
+   "time": "22:04",
+   "mealId": "deb5e298-13f",
+   "items": [
+    {
+     "ing": "d48b0e87-c56",
+     "name": "Chicken Breast Sains",
+     "g": 400,
+     "mode": "g",
+     "qty": 400,
+     "label": "400g",
+     "n": {
+      "kcal": 548,
+      "fat": 6.4,
+      "satfat": 2,
+      "carbs": 0,
+      "sugars": 0,
+      "fibre": 0,
+      "protein": 104,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "d412d30c-775",
+     "name": "Pasta M&S dry weight",
+     "g": 100,
+     "mode": "g",
+     "qty": 100,
+     "label": "100g",
+     "n": {
+      "kcal": 353,
+      "fat": 1.4,
+      "satfat": 0.3,
+      "carbs": 71.4,
+      "sugars": 1.9,
+      "fibre": 3,
+      "protein": 12.2,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "246c409a-ce0",
+     "name": "Paprika 1 spoon = 5g",
+     "g": 5,
+     "mode": "g",
+     "qty": 5,
+     "label": "5g",
+     "n": {
+      "kcal": 14.1,
+      "fat": 0.645,
+      "satfat": 0.145,
+      "carbs": 2.7,
+      "sugars": 0.515,
+      "fibre": 1.745,
+      "protein": 0.705,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "7418b860-908",
+     "name": "Oregano 1 spoon = 1g",
+     "g": 1,
+     "mode": "g",
+     "qty": 1,
+     "label": "1g",
+     "n": {
+      "kcal": 2.65,
+      "fat": 0.043,
+      "satfat": 0.016,
+      "carbs": 0.689,
+      "sugars": 0.041,
+      "fibre": 0.425,
+      "protein": 0.09,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "9b1537a5-6fe",
+     "name": "Black Pepper (1 spoon = 6g)",
+     "g": 3,
+     "mode": "g",
+     "qty": 3,
+     "label": "3g",
+     "n": {
+      "kcal": 7.53,
+      "fat": 0.099,
+      "satfat": 0.042,
+      "carbs": 1.917,
+      "sugars": 0.018,
+      "fibre": 0.759,
+      "protein": 0.312,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "6cc6eaaf-1f8",
+     "name": "Salt (1 spoon=15g)",
+     "g": 7.5,
+     "mode": "g",
+     "qty": 7.5,
+     "label": "7.5g",
+     "n": {
+      "kcal": 0,
+      "fat": 0,
+      "satfat": 0,
+      "carbs": 0,
+      "sugars": 0,
+      "fibre": 0,
+      "protein": 0,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "7572822a-322",
+     "name": "Chopped Garlic (1 spoon = 20g)",
+     "g": 15,
+     "mode": "g",
+     "qty": 15,
+     "label": "15g",
+     "n": {
+      "kcal": 11.4,
+      "fat": 0,
+      "satfat": 0,
+      "carbs": 1.695,
+      "sugars": 0.105,
+      "fibre": 0,
+      "protein": 0.705,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "4765e180-2e2",
+     "name": "Sundried Tomato Paste M&S",
+     "g": 25,
+     "mode": "g",
+     "qty": 25,
+     "label": "25g",
+     "n": {
+      "kcal": 123,
+      "fat": 11.475,
+      "satfat": 1.225,
+      "carbs": 3.725,
+      "sugars": 2.775,
+      "fibre": 0.95,
+      "protein": 0.75,
+      "salt": 0.613
+     }
+    },
+    {
+     "ing": "44fd553c-622",
+     "name": "Passata Sains",
+     "g": 125,
+     "mode": "g",
+     "qty": 125,
+     "label": "125g",
+     "n": {
+      "kcal": 38.75,
+      "fat": 1,
+      "satfat": 0.5,
+      "carbs": 5.25,
+      "sugars": 4.625,
+      "fibre": 0,
+      "protein": 1.875,
+      "salt": 0.038
+     }
+    },
+    {
+     "ing": "65756920-3bf",
+     "name": "Cream Cheese Philly",
+     "g": 38,
+     "mode": "g",
+     "qty": 38,
+     "label": "38g",
+     "n": {
+      "kcal": 85.88,
+      "fat": 7.98,
+      "satfat": 5.32,
+      "carbs": 1.634,
+      "sugars": 1.634,
+      "fibre": 0,
+      "protein": 2.052,
+      "salt": 0.285
+     }
+    },
+    {
+     "ing": "f9691344-18a",
+     "name": "Parm-reg powder",
+     "g": 10,
+     "mode": "g",
+     "qty": 10,
+     "label": "10g",
+     "n": {
+      "kcal": 40.2,
+      "fat": 2.97,
+      "satfat": 1.96,
+      "carbs": 0,
+      "sugars": 0,
+      "fibre": 0,
+      "protein": 3.24,
+      "salt": 0.163
+     }
+    },
+    {
+     "ing": "7b454b5b-f35",
+     "name": "Spinach M&S",
+     "g": 40,
+     "mode": "g",
+     "qty": 40,
+     "label": "40g",
+     "n": {
+      "kcal": 7.6,
+      "fat": 0.24,
+      "satfat": 0,
+      "carbs": 0,
+      "sugars": 0,
+      "fibre": 0.48,
+      "protein": 1.04,
+      "salt": 0.032
+     }
+    }
+   ]
   }
  ]
 }
