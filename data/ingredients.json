@@ -857,5 +857,22 @@
   },
   "unit": null,
   "updated": "2026-12-01"
+ },
+ {
+  "id": "22edf9de-f0e",
+  "name": "Popeyes 8 piece tenders",
+  "base": "g",
+  "per100": {
+   "kcal": 11825,
+   "fat": 593.75,
+   "satfat": 200,
+   "carbs": 642.5,
+   "sugars": 10,
+   "fibre": 110,
+   "protein": 1037.5,
+   "salt": 130
+  },
+  "unit": null,
+  "updated": "2026-12-01"
  }
 ]
