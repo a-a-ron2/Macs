@@ -338,6 +338,32 @@
      }
     }
    ]
+  },
+  {
+   "id": "106b3924-981",
+   "slot": "Dinner",
+   "title": "",
+   "time": "20:28",
+   "items": [
+    {
+     "ing": "ccde8591-a2d",
+     "name": "Nescafé Cappuccino",
+     "g": 100,
+     "mode": "g",
+     "qty": 100,
+     "label": "100g",
+     "n": {
+      "kcal": 61,
+      "fat": 2.2,
+      "satfat": 1.9,
+      "carbs": 7.7,
+      "sugars": 4,
+      "fibre": 0.8,
+      "protein": 2,
+      "salt": 0.24
+     }
+    }
+   ]
   }
  ]
 }
