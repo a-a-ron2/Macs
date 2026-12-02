@@ -420,17 +420,17 @@
   "items": [
    {
     "ing": "d48b0e87-c56",
-    "name": "Sains Chicken Breast",
-    "g": 400,
+    "name": "Chicken Breast Sains",
+    "g": 350,
     "mode": "g",
-    "qty": 400
+    "qty": 350
    },
    {
     "ing": "8d1b87da-285",
     "name": "Tilda Basmati Rice",
-    "g": 100,
+    "g": 70,
     "mode": "g",
-    "qty": 100
+    "qty": 70
    },
    {
     "ing": "7572822a-322",
@@ -455,10 +455,10 @@
    },
    {
     "ing": "201fb2f4-cb6",
-    "name": "Light Soy Sauce (1 spoon = 7.5g)",
+    "name": "Soy Sauce Light Sains (1 spoon = 7.5g)",
     "g": 3.8,
     "mode": "g",
-    "qty": 3.75
+    "qty": 3.8
    },
    {
     "ing": "3bc92613-7e7",
@@ -504,14 +504,14 @@
    },
    {
     "ing": "3dd41a3c-983",
-    "name": "Fage 0% Gr yogurt",
+    "name": "0% Gr yogurt Fage",
     "g": 75,
     "mode": "g",
     "qty": 75
    },
    {
     "ing": "547a7e32-255",
-    "name": "Light Mayo Hellman's",
+    "name": "Mayo Hellman's Light",
     "g": 15,
     "mode": "g",
     "qty": 15
@@ -539,7 +539,7 @@
    },
    {
     "ing": "fd1953f6-9cb",
-    "name": "1 Onion",
+    "name": "Onion",
     "g": 27.5,
     "mode": "g",
     "qty": 27.5
@@ -553,7 +553,7 @@
    },
    {
     "ing": "7ef0fcec-9e3",
-    "name": "1 tomato",
+    "name": "Tomato",
     "g": 62,
     "mode": "g",
     "qty": 62
