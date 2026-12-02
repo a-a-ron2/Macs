@@ -566,21 +566,21 @@
   "items": [
    {
     "ing": "d48b0e87-c56",
-    "name": "Sains Chicken Breast",
-    "g": 400,
+    "name": "Chicken Breast Sains",
+    "g": 350,
     "mode": "g",
-    "qty": 400
+    "qty": 350
    },
    {
     "ing": "8d1b87da-285",
     "name": "Tilda Basmati Rice",
-    "g": 100,
+    "g": 70,
     "mode": "g",
-    "qty": 100
+    "qty": 70
    },
    {
     "ing": "3dd41a3c-983",
-    "name": "Fage 0% Gr yogurt",
+    "name": "0% Gr yogurt Fage",
     "g": 30,
     "mode": "g",
     "qty": 30
@@ -588,9 +588,9 @@
    {
     "ing": "c78965c7-e3e",
     "name": "Canola oil (1 spoon = 8g)",
-    "g": 12,
+    "g": 8,
     "mode": "g",
-    "qty": 12
+    "qty": 8
    },
    {
     "ing": "ed7b11af-2ed",
@@ -625,7 +625,7 @@
     "name": "Cumin 1 spoon = 5g",
     "g": 1.3,
     "mode": "g",
-    "qty": 1.25
+    "qty": 1.3
    },
    {
     "ing": "9b1537a5-6fe",
@@ -643,7 +643,7 @@
    },
    {
     "ing": "3dd41a3c-983",
-    "name": "Fage 0% Gr yogurt",
+    "name": "0% Gr yogurt Fage",
     "g": 100,
     "mode": "g",
     "qty": 100
@@ -657,7 +657,7 @@
    },
    {
     "ing": "7ef0fcec-9e3",
-    "name": "1 tomato",
+    "name": "Tomato",
     "g": 62,
     "mode": "g",
     "qty": 62
@@ -671,7 +671,7 @@
    },
    {
     "ing": "fd1953f6-9cb",
-    "name": "1 Onion",
+    "name": "Onion",
     "g": 27.5,
     "mode": "g",
     "qty": 27.5
