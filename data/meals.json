@@ -586,13 +586,6 @@
     "qty": 30
    },
    {
-    "ing": "c78965c7-e3e",
-    "name": "Canola oil (1 spoon = 8g)",
-    "g": 4,
-    "mode": "g",
-    "qty": 4
-   },
-   {
     "ing": "ed7b11af-2ed",
     "name": "Lemon juice (1spoon = 5g)",
     "g": 50,
@@ -682,6 +675,13 @@
     "g": 50,
     "mode": "g",
     "qty": 50
+   },
+   {
+    "ing": "9e3a6d75-abe",
+    "name": "Olive oil EV (1 spoon = 8g)",
+    "g": 4,
+    "mode": "g",
+    "qty": 4
    }
   ]
  },
