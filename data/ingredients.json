@@ -891,5 +891,22 @@
   },
   "unit": null,
   "updated": "2026-12-02"
+ },
+ {
+  "id": "9e3a6d75-abe",
+  "name": "Olive oil EV (1 spoon = 8g)",
+  "base": "g",
+  "per100": {
+   "kcal": 823,
+   "fat": 91.4,
+   "satfat": 15.4,
+   "carbs": 0,
+   "sugars": 0,
+   "fibre": 0,
+   "protein": 0,
+   "salt": 0
+  },
+  "unit": null,
+  "updated": "2026-12-03"
  }
 ]
