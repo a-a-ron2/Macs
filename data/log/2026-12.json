@@ -751,19 +751,19 @@
     {
      "ing": "9d96683e-89f",
      "name": "Bagel original ny 1bagel= 88g",
-     "g": 100,
+     "g": 88,
      "mode": "g",
-     "qty": 100,
-     "label": "100g",
+     "qty": 88,
+     "label": "88g",
      "n": {
-      "kcal": 265,
-      "fat": 1.6,
-      "satfat": 0.3,
-      "carbs": 51.5,
-      "sugars": 4.3,
-      "fibre": 3.2,
-      "protein": 9.4,
-      "salt": 0.62
+      "kcal": 233.2,
+      "fat": 1.408,
+      "satfat": 0.264,
+      "carbs": 45.32,
+      "sugars": 3.784,
+      "fibre": 2.816,
+      "protein": 8.272,
+      "salt": 0.546
      }
     },
     {
