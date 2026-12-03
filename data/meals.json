@@ -39,7 +39,7 @@
    },
    {
     "ing": "d48b0e87-c56",
-    "name": "Sains Chicken Breast",
+    "name": "Chicken Breast Sains",
     "g": 400,
     "mode": "g",
     "qty": 400
@@ -59,13 +59,6 @@
     "qty": 15
    },
    {
-    "ing": "c78965c7-e3e",
-    "name": "Canola oil (1 spoon = 8g)",
-    "g": 4,
-    "mode": "g",
-    "qty": 4
-   },
-   {
     "ing": "704be3fb-408",
     "name": "Canned Sweet Corn M&S",
     "g": 15,
@@ -74,14 +67,14 @@
    },
    {
     "ing": "7ef0fcec-9e3",
-    "name": "1 tomato",
+    "name": "Tomato",
     "g": 62,
     "mode": "g",
     "qty": 62
    },
    {
     "ing": "fd1953f6-9cb",
-    "name": "1 Onion",
+    "name": "Onion",
     "g": 27.5,
     "mode": "g",
     "qty": 27.5
@@ -141,6 +134,13 @@
     "g": 6,
     "mode": "g",
     "qty": 6
+   },
+   {
+    "ing": "9e3a6d75-abe",
+    "name": "Olive oil EV (1 spoon = 8g)",
+    "g": 4,
+    "mode": "g",
+    "qty": 4
    }
   ]
  },
