@@ -1738,6 +1738,32 @@
      }
     }
    ]
+  },
+  {
+   "id": "b035026e-10d",
+   "slot": "Snack",
+   "title": "",
+   "time": "16:37",
+   "items": [
+    {
+     "ing": "5388ff4a-b42",
+     "name": "Magnum White Choc bar",
+     "g": 100,
+     "mode": "g",
+     "qty": 100,
+     "label": "100ml",
+     "n": {
+      "kcal": 226,
+      "fat": 14,
+      "satfat": 9.8,
+      "carbs": 22,
+      "sugars": 18,
+      "fibre": 0,
+      "protein": 3.1,
+      "salt": 0.1
+     }
+    }
+   ]
   }
  ]
 }
