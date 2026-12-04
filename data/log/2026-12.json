@@ -2133,6 +2133,50 @@
      }
     }
    ]
+  },
+  {
+   "id": "9cc3a545-b9d",
+   "slot": "Dinner",
+   "title": "",
+   "time": "21:03",
+   "items": [
+    {
+     "ing": "9d96683e-89f",
+     "name": "Bagel original ny 1bagel= 88g",
+     "g": 88,
+     "mode": "g",
+     "qty": 88,
+     "label": "88g",
+     "n": {
+      "kcal": 233.2,
+      "fat": 1.408,
+      "satfat": 0.264,
+      "carbs": 45.32,
+      "sugars": 3.784,
+      "fibre": 2.816,
+      "protein": 8.272,
+      "salt": 0.546
+     }
+    },
+    {
+     "ing": "65756920-3bf",
+     "name": "Cream Cheese Philly",
+     "g": 20,
+     "mode": "g",
+     "qty": 20,
+     "label": "20g",
+     "n": {
+      "kcal": 45.2,
+      "fat": 4.2,
+      "satfat": 2.8,
+      "carbs": 0.86,
+      "sugars": 0.86,
+      "fibre": 0,
+      "protein": 1.08,
+      "salt": 0.15
+     }
+    }
+   ]
   }
  ]
 }
