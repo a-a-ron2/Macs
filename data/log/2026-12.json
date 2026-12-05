@@ -2178,5 +2178,376 @@
     }
    ]
   }
+ ],
+ "2026-12-05": [
+  {
+   "id": "1ba06585-ae0",
+   "slot": "Snack",
+   "title": "Peruvian Chicken and rice bowl",
+   "time": "16:53",
+   "mealId": "18edf788-225",
+   "items": [
+    {
+     "ing": "d48b0e87-c56",
+     "name": "Chicken Breast Sains",
+     "g": 350,
+     "mode": "g",
+     "qty": 350,
+     "label": "350g",
+     "n": {
+      "kcal": 479.5,
+      "fat": 5.6,
+      "satfat": 1.75,
+      "carbs": 0,
+      "sugars": 0,
+      "fibre": 0,
+      "protein": 77,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "8d1b87da-285",
+     "name": "Tilda Basmati Rice",
+     "g": 70,
+     "mode": "g",
+     "qty": 70,
+     "label": "70g",
+     "n": {
+      "kcal": 245.7,
+      "fat": 0.56,
+      "satfat": 0.14,
+      "carbs": 54.39,
+      "sugars": 0.35,
+      "fibre": 0.7,
+      "protein": 5.46,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "7572822a-322",
+     "name": "Chopped Garlic (1 spoon = 20g)",
+     "g": 10,
+     "mode": "g",
+     "qty": 10,
+     "label": "10g",
+     "n": {
+      "kcal": 7.6,
+      "fat": 0,
+      "satfat": 0,
+      "carbs": 1.13,
+      "sugars": 0.07,
+      "fibre": 0,
+      "protein": 0.47,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "5c03a020-5d3",
+     "name": "Lime Juice 1 spoon = 5g",
+     "g": 20,
+     "mode": "g",
+     "qty": 20,
+     "label": "20ml",
+     "n": {
+      "kcal": 5,
+      "fat": 0,
+      "satfat": 0,
+      "carbs": 1.68,
+      "sugars": 0.34,
+      "fibre": 0.08,
+      "protein": 0.08,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "201fb2f4-cb6",
+     "name": "Soy Sauce Light Sains (1 spoon = 7.5g)",
+     "g": 3.8,
+     "mode": "g",
+     "qty": 3.8,
+     "label": "3.8g",
+     "n": {
+      "kcal": 2.432,
+      "fat": 0,
+      "satfat": 0,
+      "carbs": 0.464,
+      "sugars": 0.399,
+      "fibre": 0,
+      "protein": 0.144,
+      "salt": 0.762
+     }
+    },
+    {
+     "ing": "3bc92613-7e7",
+     "name": "Cumin 1 spoon = 5g",
+     "g": 2.5,
+     "mode": "g",
+     "qty": 2.5,
+     "label": "2.5g",
+     "n": {
+      "kcal": 9.375,
+      "fat": 0.558,
+      "satfat": 0.038,
+      "carbs": 1.105,
+      "sugars": 0.058,
+      "fibre": 0.263,
+      "protein": 0.445,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "246c409a-ce0",
+     "name": "Paprika 1 spoon = 5g",
+     "g": 2.5,
+     "mode": "g",
+     "qty": 2.5,
+     "label": "2.5g",
+     "n": {
+      "kcal": 7.05,
+      "fat": 0.323,
+      "satfat": 0.073,
+      "carbs": 1.35,
+      "sugars": 0.258,
+      "fibre": 0.873,
+      "protein": 0.353,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "7418b860-908",
+     "name": "Oregano 1 spoon = 1g",
+     "g": 0.5,
+     "mode": "g",
+     "qty": 0.5,
+     "label": "0.5g",
+     "n": {
+      "kcal": 1.325,
+      "fat": 0.022,
+      "satfat": 0.008,
+      "carbs": 0.345,
+      "sugars": 0.02,
+      "fibre": 0.213,
+      "protein": 0.045,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "d87817fa-ba6",
+     "name": "Coriander (1 spoon = 4g)",
+     "g": 1,
+     "mode": "g",
+     "qty": 1,
+     "label": "1g",
+     "n": {
+      "kcal": 2.98,
+      "fat": 0.178,
+      "satfat": 0.01,
+      "carbs": 0.549,
+      "sugars": 0,
+      "fibre": 0.419,
+      "protein": 0.124,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "9b1537a5-6fe",
+     "name": "Black Pepper (1 spoon = 6g)",
+     "g": 1.5,
+     "mode": "g",
+     "qty": 1.5,
+     "label": "1.5g",
+     "n": {
+      "kcal": 3.765,
+      "fat": 0.049,
+      "satfat": 0.021,
+      "carbs": 0.958,
+      "sugars": 0.009,
+      "fibre": 0.38,
+      "protein": 0.156,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "6cc6eaaf-1f8",
+     "name": "Salt (1 spoon=15g)",
+     "g": 7.5,
+     "mode": "g",
+     "qty": 7.5,
+     "label": "7.5g",
+     "n": {
+      "kcal": 0,
+      "fat": 0,
+      "satfat": 0,
+      "carbs": 0,
+      "sugars": 0,
+      "fibre": 0,
+      "protein": 0,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "3dd41a3c-983",
+     "name": "0% Gr yogurt Fage",
+     "g": 75,
+     "mode": "g",
+     "qty": 75,
+     "label": "75g",
+     "n": {
+      "kcal": 40.5,
+      "fat": 0,
+      "satfat": 0,
+      "carbs": 2.25,
+      "sugars": 2.25,
+      "fibre": 0,
+      "protein": 7.725,
+      "salt": 0.075
+     }
+    },
+    {
+     "ing": "547a7e32-255",
+     "name": "Mayo Hellman's Light",
+     "g": 15,
+     "mode": "g",
+     "qty": 15,
+     "label": "15g",
+     "n": {
+      "kcal": 39.9,
+      "fat": 3.9,
+      "satfat": 0.39,
+      "carbs": 0.915,
+      "sugars": 0.345,
+      "fibre": 0,
+      "protein": 0,
+      "salt": 0.255
+     }
+    },
+    {
+     "ing": "7572822a-322",
+     "name": "Chopped Garlic (1 spoon = 20g)",
+     "g": 5,
+     "mode": "g",
+     "qty": 5,
+     "label": "5g",
+     "n": {
+      "kcal": 3.8,
+      "fat": 0,
+      "satfat": 0,
+      "carbs": 0.565,
+      "sugars": 0.035,
+      "fibre": 0,
+      "protein": 0.235,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "5c03a020-5d3",
+     "name": "Lime Juice 1 spoon = 5g",
+     "g": 10,
+     "mode": "g",
+     "qty": 10,
+     "label": "10ml",
+     "n": {
+      "kcal": 2.5,
+      "fat": 0,
+      "satfat": 0,
+      "carbs": 0.84,
+      "sugars": 0.17,
+      "fibre": 0.04,
+      "protein": 0.04,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "9e3a6d75-abe",
+     "name": "Olive oil EV (1 spoon = 8g)",
+     "g": 4,
+     "mode": "g",
+     "qty": 4,
+     "label": "4g",
+     "n": {
+      "kcal": 32.92,
+      "fat": 3.656,
+      "satfat": 0.616,
+      "carbs": 0,
+      "sugars": 0,
+      "fibre": 0,
+      "protein": 0,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "fd1953f6-9cb",
+     "name": "Onion",
+     "g": 27.5,
+     "mode": "g",
+     "qty": 27.5,
+     "label": "27.5g",
+     "n": {
+      "kcal": 11,
+      "fat": 0.025,
+      "satfat": 0,
+      "carbs": 2.575,
+      "sugars": 1.175,
+      "fibre": 0.475,
+      "protein": 0.3,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "88d1eeb5-75d",
+     "name": "Cucumber with skin",
+     "g": 50,
+     "mode": "g",
+     "qty": 50,
+     "label": "50g",
+     "n": {
+      "kcal": 7.5,
+      "fat": 0,
+      "satfat": 0,
+      "carbs": 1.8,
+      "sugars": 0.85,
+      "fibre": 0.25,
+      "protein": 0.35,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "7ef0fcec-9e3",
+     "name": "Tomato",
+     "g": 62,
+     "mode": "g",
+     "qty": 62,
+     "label": "62g",
+     "n": {
+      "kcal": 11.089,
+      "fat": 0.101,
+      "satfat": 0,
+      "carbs": 2.419,
+      "sugars": 1.613,
+      "fibre": 0.756,
+      "protein": 0.554,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "9e3a6d75-abe",
+     "name": "Olive oil EV (1 spoon = 8g)",
+     "g": 4,
+     "mode": "g",
+     "qty": 4,
+     "label": "4g",
+     "n": {
+      "kcal": 32.92,
+      "fat": 3.656,
+      "satfat": 0.616,
+      "carbs": 0,
+      "sugars": 0,
+      "fibre": 0,
+      "protein": 0,
+      "salt": 0
+     }
+    }
+   ]
+  }
  ]
 }
