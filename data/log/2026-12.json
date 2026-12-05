@@ -2592,6 +2592,32 @@
      }
     }
    ]
+  },
+  {
+   "id": "f2651303-3f6",
+   "slot": "Dinner",
+   "title": "",
+   "time": "18:56",
+   "items": [
+    {
+     "ing": "129b091c-66f",
+     "name": "Coke orig",
+     "g": 100,
+     "mode": "g",
+     "qty": 100,
+     "label": "100g",
+     "n": {
+      "kcal": 139,
+      "fat": 0,
+      "satfat": 0,
+      "carbs": 35,
+      "sugars": 35,
+      "fibre": 0,
+      "protein": 0,
+      "salt": 0
+     }
+    }
+   ]
   }
  ]
 }
