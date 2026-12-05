@@ -908,5 +908,22 @@
   },
   "unit": null,
   "updated": "2026-12-03"
+ },
+ {
+  "id": "129b091c-66f",
+  "name": "Coke orig",
+  "base": "g",
+  "per100": {
+   "kcal": 139,
+   "fat": 0,
+   "satfat": 0,
+   "carbs": 35,
+   "sugars": 35,
+   "fibre": 0,
+   "protein": 0,
+   "salt": 0
+  },
+  "unit": null,
+  "updated": "2026-12-05"
  }
 ]
