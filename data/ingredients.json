@@ -976,5 +976,22 @@
   },
   "unit": null,
   "updated": "2026-12-06"
+ },
+ {
+  "id": "fa1d13a7-20f",
+  "name": "ON 50g protein",
+  "base": "g",
+  "per100": {
+   "kcal": 290,
+   "fat": 1,
+   "satfat": 0.5,
+   "carbs": 20,
+   "sugars": 20,
+   "fibre": 0,
+   "protein": 50,
+   "salt": 0
+  },
+  "unit": null,
+  "updated": "2026-12-06"
  }
 ]
