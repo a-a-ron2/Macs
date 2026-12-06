@@ -925,5 +925,22 @@
   },
   "unit": null,
   "updated": "2026-12-05"
+ },
+ {
+  "id": "e6a40977-c19",
+  "name": "Kokkoro Chicken Katsu s",
+  "base": "g",
+  "per100": {
+   "kcal": 520,
+   "fat": 18,
+   "satfat": 0,
+   "carbs": 62,
+   "sugars": 0,
+   "fibre": 0,
+   "protein": 24,
+   "salt": 0
+  },
+  "unit": null,
+  "updated": "2026-12-06"
  }
 ]
