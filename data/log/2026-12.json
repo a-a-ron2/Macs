@@ -2838,6 +2838,32 @@
      }
     }
    ]
+  },
+  {
+   "id": "650a535c-c67",
+   "slot": "Dinner",
+   "title": "",
+   "time": "18:07",
+   "items": [
+    {
+     "ing": "fa1d13a7-20f",
+     "name": "ON 50g protein",
+     "g": 100,
+     "mode": "g",
+     "qty": 100,
+     "label": "100g",
+     "n": {
+      "kcal": 290,
+      "fat": 1,
+      "satfat": 0.5,
+      "carbs": 20,
+      "sugars": 20,
+      "fibre": 0,
+      "protein": 50,
+      "salt": 0
+     }
+    }
+   ]
   }
  ]
 }
