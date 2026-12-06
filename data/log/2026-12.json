@@ -2812,6 +2812,32 @@
      }
     }
    ]
+  },
+  {
+   "id": "da63a825-a50",
+   "slot": "Snack",
+   "title": "",
+   "time": "15:46",
+   "items": [
+    {
+     "ing": "346d4a2c-b49",
+     "name": "Fanta regular",
+     "g": 100,
+     "mode": "g",
+     "qty": 100,
+     "label": "100g",
+     "n": {
+      "kcal": 63,
+      "fat": 0,
+      "satfat": 0,
+      "carbs": 4.5,
+      "sugars": 4.4,
+      "fibre": 0,
+      "protein": 0,
+      "salt": 0
+     }
+    }
+   ]
   }
  ]
 }
