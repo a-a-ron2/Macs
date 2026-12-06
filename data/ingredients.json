@@ -959,5 +959,22 @@
   },
   "unit": null,
   "updated": "2026-12-06"
+ },
+ {
+  "id": "346d4a2c-b49",
+  "name": "Fanta regular",
+  "base": "g",
+  "per100": {
+   "kcal": 63,
+   "fat": 0,
+   "satfat": 0,
+   "carbs": 4.5,
+   "sugars": 4.4,
+   "fibre": 0,
+   "protein": 0,
+   "salt": 0
+  },
+  "unit": null,
+  "updated": "2026-12-06"
  }
 ]
