@@ -2760,6 +2760,32 @@
      }
     }
    ]
+  },
+  {
+   "id": "254b4a4c-39d",
+   "slot": "Lunch",
+   "title": "",
+   "time": "14:23",
+   "items": [
+    {
+     "ing": "e6a40977-c19",
+     "name": "Kokkoro Chicken Katsu s",
+     "g": 100,
+     "mode": "g",
+     "qty": 100,
+     "label": "100g",
+     "n": {
+      "kcal": 520,
+      "fat": 18,
+      "satfat": 0,
+      "carbs": 62,
+      "sugars": 0,
+      "fibre": 0,
+      "protein": 24,
+      "salt": 0
+     }
+    }
+   ]
   }
  ]
 }
