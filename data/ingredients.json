@@ -993,5 +993,22 @@
   },
   "unit": null,
   "updated": "2026-12-06"
+ },
+ {
+  "id": "103bea91-20d",
+  "name": "Salmon Sains",
+  "base": "g",
+  "per100": {
+   "kcal": 231,
+   "fat": 15.3,
+   "satfat": 2.6,
+   "carbs": 0,
+   "sugars": 0,
+   "fibre": 0,
+   "protein": 21,
+   "salt": 0
+  },
+  "unit": null,
+  "updated": "2026-12-10"
  }
 ]
