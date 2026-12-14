@@ -3107,24 +3107,6 @@
      }
     },
     {
-     "ing": "f9691344-18a",
-     "name": "Parm-reg powder",
-     "g": 10,
-     "mode": "g",
-     "qty": 10,
-     "label": "10g",
-     "n": {
-      "kcal": 40.2,
-      "fat": 2.97,
-      "satfat": 1.96,
-      "carbs": 0,
-      "sugars": 0,
-      "fibre": 0,
-      "protein": 3.24,
-      "salt": 0.163
-     }
-    },
-    {
      "ing": "7b454b5b-f35",
      "name": "Spinach M&S",
      "g": 65,
