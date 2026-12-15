@@ -1027,5 +1027,22 @@
   },
   "unit": null,
   "updated": "2026-12-15"
+ },
+ {
+  "id": "3a715624-772",
+  "name": "Blueberries",
+  "base": "g",
+  "per100": {
+   "kcal": 57,
+   "fat": 0.33,
+   "satfat": 0.03,
+   "carbs": 14.5,
+   "sugars": 10,
+   "fibre": 2.4,
+   "protein": 0.74,
+   "salt": 0.01
+  },
+  "unit": null,
+  "updated": "2026-12-15"
  }
 ]
