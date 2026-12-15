@@ -1010,5 +1010,22 @@
   },
   "unit": null,
   "updated": "2026-12-10"
+ },
+ {
+  "id": "88bf5696-b8b",
+  "name": "Cream Cheese Light M&S",
+  "base": "g",
+  "per100": {
+   "kcal": 162,
+   "fat": 11.5,
+   "satfat": 7.3,
+   "carbs": 5.9,
+   "sugars": 4.1,
+   "fibre": 0,
+   "protein": 8.8,
+   "salt": 0.35
+  },
+  "unit": null,
+  "updated": "2026-12-15"
  }
 ]
