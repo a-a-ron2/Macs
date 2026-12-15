@@ -4196,6 +4196,32 @@
      }
     }
    ]
+  },
+  {
+   "id": "7bf1152c-831",
+   "slot": "Lunch",
+   "title": "",
+   "time": "12:18",
+   "items": [
+    {
+     "ing": "3a715624-772",
+     "name": "Blueberries",
+     "g": 150,
+     "mode": "g",
+     "qty": 150,
+     "label": "150g",
+     "n": {
+      "kcal": 85.5,
+      "fat": 0.495,
+      "satfat": 0.045,
+      "carbs": 21.75,
+      "sugars": 15,
+      "fibre": 3.6,
+      "protein": 1.11,
+      "salt": 0.015
+     }
+    }
+   ]
   }
  ]
 }
