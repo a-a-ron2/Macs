@@ -1044,5 +1044,22 @@
   },
   "unit": null,
   "updated": "2026-12-15"
+ },
+ {
+  "id": "e9b59e93-976",
+  "name": "Naan Tesco clay oven",
+  "base": "g",
+  "per100": {
+   "kcal": 251,
+   "fat": 4.5,
+   "satfat": 0.6,
+   "carbs": 43.3,
+   "sugars": 2.8,
+   "fibre": 2.4,
+   "protein": 8.1,
+   "salt": 1.08
+  },
+  "unit": null,
+  "updated": "2026-12-15"
  }
 ]
