@@ -158,9 +158,9 @@
    {
     "ing": "d412d30c-775",
     "name": "Pasta M&S dry weight",
-    "g": 100,
+    "g": 50,
     "mode": "g",
-    "qty": 100
+    "qty": 50
    },
    {
     "ing": "246c409a-ce0",
@@ -212,8 +212,8 @@
     "qty": 125
    },
    {
-    "ing": "65756920-3bf",
-    "name": "Cream Cheese Philly",
+    "ing": "88bf5696-b8b",
+    "name": "Cream Cheese Light M&S",
     "g": 50,
     "mode": "g",
     "qty": 50
