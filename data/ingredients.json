@@ -1078,5 +1078,22 @@
   },
   "unit": null,
   "updated": "2026-12-16"
+ },
+ {
+  "id": "73ceefd8-fb7",
+  "name": "Trifle pot strawberry M&S",
+  "base": "g",
+  "per100": {
+   "kcal": 148,
+   "fat": 6.3,
+   "satfat": 3.8,
+   "carbs": 19.9,
+   "sugars": 12.4,
+   "fibre": 0.6,
+   "protein": 2.7,
+   "salt": 0.2
+  },
+  "unit": null,
+  "updated": "2026-12-18"
  }
 ]
