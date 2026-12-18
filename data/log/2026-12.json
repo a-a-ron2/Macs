@@ -4964,5 +4964,33 @@
     }
    ]
   }
+ ],
+ "2026-12-18": [
+  {
+   "id": "e93661af-435",
+   "slot": "Lunch",
+   "title": "",
+   "time": "12:21",
+   "items": [
+    {
+     "ing": "73ceefd8-fb7",
+     "name": "Trifle pot strawberry M&S",
+     "g": 150,
+     "mode": "g",
+     "qty": 150,
+     "label": "150g",
+     "n": {
+      "kcal": 222,
+      "fat": 9.45,
+      "satfat": 5.7,
+      "carbs": 29.85,
+      "sugars": 18.6,
+      "fibre": 0.9,
+      "protein": 4.05,
+      "salt": 0.3
+     }
+    }
+   ]
+  }
  ]
 }
