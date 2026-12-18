@@ -4991,6 +4991,50 @@
      }
     }
    ]
+  },
+  {
+   "id": "63f6648a-366",
+   "slot": "Snack",
+   "title": "",
+   "time": "15:47",
+   "items": [
+    {
+     "ing": "22edf9de-f0e",
+     "name": "Popeyes 8 piece tenders",
+     "g": 100,
+     "mode": "g",
+     "qty": 100,
+     "label": "100g",
+     "n": {
+      "kcal": 946,
+      "fat": 47.5,
+      "satfat": 16,
+      "carbs": 51.4,
+      "sugars": 0.8,
+      "fibre": 8.8,
+      "protein": 83,
+      "salt": 10.4
+     }
+    },
+    {
+     "ing": "160ed6ea-bcd",
+     "name": "Popeyes ranch dip",
+     "g": 35,
+     "mode": "g",
+     "qty": 35,
+     "label": "35g",
+     "n": {
+      "kcal": 185.15,
+      "fat": 19.39,
+      "satfat": 1.4,
+      "carbs": 2.205,
+      "sugars": 1.295,
+      "fibre": 0,
+      "protein": 0.42,
+      "salt": 0.567
+     }
+    }
+   ]
   }
  ]
 }
