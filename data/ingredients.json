@@ -1112,5 +1112,22 @@
   },
   "unit": null,
   "updated": "2026-12-20"
+ },
+ {
+  "id": "eaf4f6aa-549",
+  "name": "Black Grapes Sains",
+  "base": "g",
+  "per100": {
+   "kcal": 69,
+   "fat": 0.2,
+   "satfat": 0,
+   "carbs": 18.1,
+   "sugars": 15.5,
+   "fibre": 0.9,
+   "protein": 0.7,
+   "salt": 0
+  },
+  "unit": null,
+  "updated": "2026-12-20"
  }
 ]
