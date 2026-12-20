@@ -5885,6 +5885,32 @@
      }
     }
    ]
+  },
+  {
+   "id": "17bbf498-fe4",
+   "slot": "Dinner",
+   "title": "",
+   "time": "21:14",
+   "items": [
+    {
+     "ing": "0680593f-d24",
+     "name": "Mango",
+     "g": 250,
+     "mode": "g",
+     "qty": 250,
+     "label": "250g",
+     "n": {
+      "kcal": 150,
+      "fat": 1,
+      "satfat": 0,
+      "carbs": 37.5,
+      "sugars": 34.25,
+      "fibre": 4,
+      "protein": 2,
+      "salt": 0
+     }
+    }
+   ]
   }
  ]
 }
