@@ -5815,6 +5815,32 @@
      }
     }
    ]
+  },
+  {
+   "id": "d603adfc-f58",
+   "slot": "Dinner",
+   "title": "",
+   "time": "20:55",
+   "items": [
+    {
+     "ing": "eaf1cd02-9ad",
+     "name": "Sprite",
+     "g": 500,
+     "mode": "g",
+     "qty": 500,
+     "label": "500ml",
+     "n": {
+      "kcal": 95,
+      "fat": 0,
+      "satfat": 0,
+      "carbs": 22,
+      "sugars": 22,
+      "fibre": 0,
+      "protein": 0,
+      "salt": 0
+     }
+    }
+   ]
   }
  ]
 }
