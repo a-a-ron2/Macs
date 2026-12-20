@@ -5841,6 +5841,50 @@
      }
     }
    ]
+  },
+  {
+   "id": "d555f52d-9a6",
+   "slot": "Dinner",
+   "title": "",
+   "time": "21:01",
+   "items": [
+    {
+     "ing": "aa505fb0-b02",
+     "name": "35g Protein shake",
+     "g": 100,
+     "mode": "g",
+     "qty": 100,
+     "label": "100g",
+     "n": {
+      "kcal": 215,
+      "fat": 0.7,
+      "satfat": 0.3,
+      "carbs": 17.2,
+      "sugars": 17.2,
+      "fibre": 0,
+      "protein": 35,
+      "salt": 0.36
+     }
+    },
+    {
+     "ing": "aa505fb0-b02",
+     "name": "35g Protein shake",
+     "g": 100,
+     "mode": "g",
+     "qty": 100,
+     "label": "100g",
+     "n": {
+      "kcal": 215,
+      "fat": 0.7,
+      "satfat": 0.3,
+      "carbs": 17.2,
+      "sugars": 17.2,
+      "fibre": 0,
+      "protein": 35,
+      "salt": 0.36
+     }
+    }
+   ]
   }
  ]
 }
