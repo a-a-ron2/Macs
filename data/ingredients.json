@@ -1129,5 +1129,22 @@
   },
   "unit": null,
   "updated": "2026-12-20"
+ },
+ {
+  "id": "0680593f-d24",
+  "name": "Mango",
+  "base": "g",
+  "per100": {
+   "kcal": 60,
+   "fat": 0.4,
+   "satfat": 0,
+   "carbs": 15,
+   "sugars": 13.7,
+   "fibre": 1.6,
+   "protein": 0.8,
+   "salt": 0
+  },
+  "unit": null,
+  "updated": "2026-12-20"
  }
 ]
