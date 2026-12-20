@@ -1095,5 +1095,22 @@
   },
   "unit": null,
   "updated": "2026-12-18"
+ },
+ {
+  "id": "eaf1cd02-9ad",
+  "name": "Sprite",
+  "base": "ml",
+  "per100": {
+   "kcal": 19,
+   "fat": 0,
+   "satfat": 0,
+   "carbs": 4.4,
+   "sugars": 4.4,
+   "fibre": 0,
+   "protein": 0,
+   "salt": 0
+  },
+  "unit": null,
+  "updated": "2026-12-20"
  }
 ]
