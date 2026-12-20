@@ -5911,6 +5911,32 @@
      }
     }
    ]
+  },
+  {
+   "id": "841eb6dd-ccc",
+   "slot": "Dinner",
+   "title": "",
+   "time": "21:21",
+   "items": [
+    {
+     "ing": "eaf4f6aa-549",
+     "name": "Black Grapes Sains",
+     "g": 500,
+     "mode": "g",
+     "qty": 500,
+     "label": "500g",
+     "n": {
+      "kcal": 345,
+      "fat": 1,
+      "satfat": 0,
+      "carbs": 90.5,
+      "sugars": 77.5,
+      "fibre": 4.5,
+      "protein": 3.5,
+      "salt": 0
+     }
+    }
+   ]
   }
  ]
 }
