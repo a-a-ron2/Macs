@@ -5795,6 +5795,24 @@
       "protein": 8.272,
       "salt": 0.546
      }
+    },
+    {
+     "ing": "88bf5696-b8b",
+     "name": "Cream Cheese Light M&S",
+     "g": 30,
+     "mode": "g",
+     "qty": 30,
+     "label": "30g",
+     "n": {
+      "kcal": 48.6,
+      "fat": 3.45,
+      "satfat": 2.19,
+      "carbs": 1.77,
+      "sugars": 1.23,
+      "fibre": 0,
+      "protein": 2.64,
+      "salt": 0.105
+     }
     }
    ]
   }
