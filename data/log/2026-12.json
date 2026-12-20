@@ -5921,18 +5921,18 @@
     {
      "ing": "eaf4f6aa-549",
      "name": "Black Grapes Sains",
-     "g": 500,
+     "g": 300,
      "mode": "g",
-     "qty": 500,
-     "label": "500g",
+     "qty": 300,
+     "label": "300g",
      "n": {
-      "kcal": 345,
-      "fat": 1,
+      "kcal": 207,
+      "fat": 0.6,
       "satfat": 0,
-      "carbs": 90.5,
-      "sugars": 77.5,
-      "fibre": 4.5,
-      "protein": 3.5,
+      "carbs": 54.3,
+      "sugars": 46.5,
+      "fibre": 2.7,
+      "protein": 2.1,
       "salt": 0
      }
     }
