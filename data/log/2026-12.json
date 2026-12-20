@@ -5771,6 +5771,32 @@
      }
     }
    ]
+  },
+  {
+   "id": "fe6b960f-684",
+   "slot": "Snack",
+   "title": "",
+   "time": "16:13",
+   "items": [
+    {
+     "ing": "9d96683e-89f",
+     "name": "Bagel original ny 1bagel= 88g",
+     "g": 88,
+     "mode": "g",
+     "qty": 88,
+     "label": "88g",
+     "n": {
+      "kcal": 233.2,
+      "fat": 1.408,
+      "satfat": 0.264,
+      "carbs": 45.32,
+      "sugars": 3.784,
+      "fibre": 2.816,
+      "protein": 8.272,
+      "salt": 0.546
+     }
+    }
+   ]
   }
  ]
 }
