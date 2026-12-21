@@ -1146,5 +1146,22 @@
   },
   "unit": null,
   "updated": "2026-12-20"
+ },
+ {
+  "id": "651fedb7-b02",
+  "name": "Ice cream sandwich Oreo",
+  "base": "g",
+  "per100": {
+   "kcal": 206,
+   "fat": 8.7,
+   "satfat": 5.9,
+   "carbs": 28,
+   "sugars": 16,
+   "fibre": 1.2,
+   "protein": 3.4,
+   "salt": 0.41
+  },
+  "unit": null,
+  "updated": "2026-12-21"
  }
 ]
