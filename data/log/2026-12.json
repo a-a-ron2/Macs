@@ -6087,6 +6087,32 @@
      }
     }
    ]
+  },
+  {
+   "id": "5c1907e8-bd4",
+   "slot": "Dinner",
+   "title": "",
+   "time": "17:48",
+   "items": [
+    {
+     "ing": "651fedb7-b02",
+     "name": "Ice cream sandwich Oreo",
+     "g": 100,
+     "mode": "g",
+     "qty": 100,
+     "label": "100g",
+     "n": {
+      "kcal": 206,
+      "fat": 8.7,
+      "satfat": 5.9,
+      "carbs": 28,
+      "sugars": 16,
+      "fibre": 1.2,
+      "protein": 3.4,
+      "salt": 0.41
+     }
+    }
+   ]
   }
  ]
 }
