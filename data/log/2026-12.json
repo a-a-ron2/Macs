@@ -6113,6 +6113,32 @@
      }
     }
    ]
+  },
+  {
+   "id": "3f897d32-1bc",
+   "slot": "Dinner",
+   "title": "",
+   "time": "18:02",
+   "items": [
+    {
+     "ing": "04ed75e5-bfe",
+     "name": "Ham and Cheese toastie train station",
+     "g": 100,
+     "mode": "g",
+     "qty": 100,
+     "label": "100g",
+     "n": {
+      "kcal": 325,
+      "fat": 12,
+      "satfat": 0,
+      "carbs": 36,
+      "sugars": 0,
+      "fibre": 0,
+      "protein": 17,
+      "salt": 0
+     }
+    }
+   ]
   }
  ]
 }
