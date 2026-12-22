@@ -6588,6 +6588,32 @@
      }
     }
    ]
+  },
+  {
+   "id": "79ec7e60-ea7",
+   "slot": "Dinner",
+   "title": "",
+   "time": "19:11",
+   "items": [
+    {
+     "ing": "84cb04e3-e15",
+     "name": "Cantaloupe",
+     "g": 350,
+     "mode": "g",
+     "qty": 350,
+     "label": "350g",
+     "n": {
+      "kcal": 119,
+      "fat": 0.7,
+      "satfat": 0,
+      "carbs": 28.7,
+      "sugars": 27.65,
+      "fibre": 3.15,
+      "protein": 2.8,
+      "salt": 0
+     }
+    }
+   ]
   }
  ]
 }
