@@ -1180,5 +1180,22 @@
   },
   "unit": null,
   "updated": "2026-12-21"
+ },
+ {
+  "id": "84cb04e3-e15",
+  "name": "Cantaloupe",
+  "base": "g",
+  "per100": {
+   "kcal": 34,
+   "fat": 0.2,
+   "satfat": 0,
+   "carbs": 8.2,
+   "sugars": 7.9,
+   "fibre": 0.9,
+   "protein": 0.8,
+   "salt": 0
+  },
+  "unit": null,
+  "updated": "2026-12-22"
  }
 ]
