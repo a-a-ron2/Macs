@@ -6615,5 +6615,52 @@
     }
    ]
   }
+ ],
+ "2026-12-23": [
+  {
+   "id": "4842f0e2-e6e",
+   "slot": "Breakfast",
+   "title": "Plain Oatmeal",
+   "time": "10:57",
+   "mealId": "1e6482e6-9c7",
+   "items": [
+    {
+     "ing": "d5da7301-000",
+     "name": "Scottish Oats Sains",
+     "g": 30,
+     "mode": "g",
+     "qty": 30,
+     "label": "30g",
+     "n": {
+      "kcal": 108.6,
+      "fat": 1.98,
+      "satfat": 0.39,
+      "carbs": 17.97,
+      "sugars": 0.27,
+      "fibre": 2.88,
+      "protein": 3.3,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "ae23fcfe-451",
+     "name": "Whole Milk Sains",
+     "g": 100,
+     "mode": "g",
+     "qty": 100,
+     "label": "100ml",
+     "n": {
+      "kcal": 66,
+      "fat": 3.7,
+      "satfat": 2.4,
+      "carbs": 4.7,
+      "sugars": 4.7,
+      "fibre": 0,
+      "protein": 3.5,
+      "salt": 0.11
+     }
+    }
+   ]
+  }
  ]
 }
