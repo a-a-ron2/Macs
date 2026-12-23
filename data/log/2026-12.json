@@ -7361,18 +7361,18 @@
     {
      "ing": "0680593f-d24",
      "name": "Mango",
-     "g": 200,
+     "g": 100,
      "mode": "g",
-     "qty": 200,
-     "label": "200g",
+     "qty": 100,
+     "label": "100g",
      "n": {
-      "kcal": 120,
-      "fat": 0.8,
+      "kcal": 60,
+      "fat": 0.4,
       "satfat": 0,
-      "carbs": 30,
-      "sugars": 27.4,
-      "fibre": 3.2,
-      "protein": 1.6,
+      "carbs": 15,
+      "sugars": 13.7,
+      "fibre": 1.6,
+      "protein": 0.8,
       "salt": 0
      }
     }
