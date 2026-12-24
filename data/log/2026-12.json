@@ -7423,6 +7423,32 @@
      }
     }
    ]
+  },
+  {
+   "id": "559a63cc-963",
+   "slot": "Lunch",
+   "title": "",
+   "time": "14:56",
+   "items": [
+    {
+     "ing": "8b17ec9b-6ff",
+     "name": "Nescafé Latte",
+     "g": 100,
+     "mode": "g",
+     "qty": 100,
+     "label": "100g",
+     "n": {
+      "kcal": 75,
+      "fat": 2.2,
+      "satfat": 1.9,
+      "carbs": 11.4,
+      "sugars": 7,
+      "fibre": 0.5,
+      "protein": 1.9,
+      "salt": 0.26
+     }
+    }
+   ]
   }
  ]
 }
