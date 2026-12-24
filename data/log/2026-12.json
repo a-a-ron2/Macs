@@ -7961,6 +7961,32 @@
      }
     }
    ]
+  },
+  {
+   "id": "a4afccf9-f15",
+   "slot": "Dinner",
+   "title": "",
+   "time": "17:44",
+   "items": [
+    {
+     "ing": "3a715624-772",
+     "name": "Blueberries",
+     "g": 100,
+     "mode": "g",
+     "qty": 100,
+     "label": "100g",
+     "n": {
+      "kcal": 57,
+      "fat": 0.33,
+      "satfat": 0.03,
+      "carbs": 14.5,
+      "sugars": 10,
+      "fibre": 2.4,
+      "protein": 0.74,
+      "salt": 0.01
+     }
+    }
+   ]
   }
  ]
 }
