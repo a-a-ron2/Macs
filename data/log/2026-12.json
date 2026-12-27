@@ -9520,6 +9520,32 @@
      }
     }
    ]
+  },
+  {
+   "id": "dfe6cf8f-0e1",
+   "slot": "Snack",
+   "title": "",
+   "time": "15:36",
+   "items": [
+    {
+     "ing": "0680593f-d24",
+     "name": "Mango",
+     "g": 300,
+     "mode": "g",
+     "qty": 300,
+     "label": "300g",
+     "n": {
+      "kcal": 180,
+      "fat": 1.2,
+      "satfat": 0,
+      "carbs": 45,
+      "sugars": 41.1,
+      "fibre": 4.8,
+      "protein": 2.4,
+      "salt": 0
+     }
+    }
+   ]
   }
  ]
 }
