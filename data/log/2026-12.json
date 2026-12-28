@@ -9997,19 +9997,19 @@
     {
      "ing": "4728079d-2a3",
      "name": "Flatbread olive oil and garlic m&s",
-     "g": 220,
+     "g": 150,
      "mode": "g",
-     "qty": 220,
-     "label": "220g",
+     "qty": 150,
+     "label": "150g",
      "n": {
-      "kcal": 712.8,
-      "fat": 27.94,
-      "satfat": 4.4,
-      "carbs": 92.62,
-      "sugars": 4.84,
-      "fibre": 5.06,
-      "protein": 20.02,
-      "salt": 1.716
+      "kcal": 486,
+      "fat": 19.05,
+      "satfat": 3,
+      "carbs": 63.15,
+      "sugars": 3.3,
+      "fibre": 3.45,
+      "protein": 13.65,
+      "salt": 1.17
      }
     }
    ]
