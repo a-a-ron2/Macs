@@ -10013,6 +10013,32 @@
      }
     }
    ]
+  },
+  {
+   "id": "9e859931-7d9",
+   "slot": "Dinner",
+   "title": "",
+   "time": "17:21",
+   "items": [
+    {
+     "ing": "fbce55c6-057",
+     "name": "Sticky toffee pudding m&s",
+     "g": 230,
+     "mode": "g",
+     "qty": 230,
+     "label": "230g",
+     "n": {
+      "kcal": 793.5,
+      "fat": 32.43,
+      "satfat": 19.55,
+      "carbs": 115.46,
+      "sugars": 79.58,
+      "fibre": 5.06,
+      "protein": 7.59,
+      "salt": 1.564
+     }
+    }
+   ]
   }
  ]
 }
