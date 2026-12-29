@@ -10093,6 +10093,32 @@
      }
     }
    ]
+  },
+  {
+   "id": "41152d5d-f37",
+   "slot": "Lunch",
+   "title": "",
+   "time": "14:05",
+   "items": [
+    {
+     "ing": "bd9ee14a-e89",
+     "name": "Chocolate Mousse Trifle",
+     "g": 470,
+     "mode": "g",
+     "qty": 470,
+     "label": "470g",
+     "n": {
+      "kcal": 1405.3,
+      "fat": 109.04,
+      "satfat": 65.8,
+      "carbs": 85.07,
+      "sugars": 64.86,
+      "fibre": 7.05,
+      "protein": 16.92,
+      "salt": 0.94
+     }
+    }
+   ]
   }
  ]
 }
