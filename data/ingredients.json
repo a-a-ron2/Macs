@@ -1271,14 +1271,14 @@
   "name": "Wingstop 12 piece original and Louisiana",
   "base": "g",
   "per100": {
-   "kcal": 1,
-   "fat": 1,
-   "satfat": 1,
-   "carbs": 1,
-   "sugars": 1,
-   "fibre": 1,
-   "protein": 1,
-   "salt": 1
+   "kcal": 984,
+   "fat": 56.4,
+   "satfat": 15,
+   "carbs": 57.6,
+   "sugars": 1.2,
+   "fibre": 3.6,
+   "protein": 56.4,
+   "salt": 8.4
   },
   "unit": null,
   "updated": "2026-12-29"
