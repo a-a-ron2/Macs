@@ -1248,5 +1248,22 @@
   },
   "unit": null,
   "updated": "2026-12-29"
+ },
+ {
+  "id": "3f666091-2ca",
+  "name": "Sun-dried tomatoes M&S",
+  "base": "g",
+  "per100": {
+   "kcal": 202,
+   "fat": 12.7,
+   "satfat": 2.1,
+   "carbs": 13.4,
+   "sugars": 13.4,
+   "fibre": 6.2,
+   "protein": 5.4,
+   "salt": 2.78
+  },
+  "unit": null,
+  "updated": "2026-12-29"
  }
 ]
