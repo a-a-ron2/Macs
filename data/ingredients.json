@@ -1231,5 +1231,22 @@
   },
   "unit": null,
   "updated": "2026-12-28"
+ },
+ {
+  "id": "bd9ee14a-e89",
+  "name": "Chocolate Mousse Trifle",
+  "base": "g",
+  "per100": {
+   "kcal": 299,
+   "fat": 23.2,
+   "satfat": 14,
+   "carbs": 18.1,
+   "sugars": 13.8,
+   "fibre": 1.5,
+   "protein": 3.6,
+   "salt": 0.2
+  },
+  "unit": null,
+  "updated": "2026-12-29"
  }
 ]
