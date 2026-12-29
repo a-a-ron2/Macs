@@ -10197,32 +10197,6 @@
      }
     }
    ]
-  },
-  {
-   "id": "64941415-cfa",
-   "slot": "Dinner",
-   "title": "",
-   "time": "21:34",
-   "items": [
-    {
-     "ing": "e0c608aa-ac2",
-     "name": "Wingstop 12 piece original and Louisiana",
-     "g": 100,
-     "mode": "g",
-     "qty": 100,
-     "label": "100g",
-     "n": {
-      "kcal": 1,
-      "fat": 1,
-      "satfat": 1,
-      "carbs": 1,
-      "sugars": 1,
-      "fibre": 1,
-      "protein": 1,
-      "salt": 1
-     }
-    }
-   ]
   }
  ]
 }
