@@ -1282,5 +1282,22 @@
   },
   "unit": null,
   "updated": "2026-12-29"
+ },
+ {
+  "id": "19735d9b-c43",
+  "name": "Popeyes 5+5 with hot honey",
+  "base": "g",
+  "per100": {
+   "kcal": 1250.5,
+   "fat": 0,
+   "satfat": 0,
+   "carbs": 0,
+   "sugars": 0,
+   "fibre": 0,
+   "protein": 0,
+   "salt": 0
+  },
+  "unit": null,
+  "updated": "2026-12-30"
  }
 ]
