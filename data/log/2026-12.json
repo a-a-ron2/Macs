@@ -10742,6 +10742,141 @@
      }
     }
    ]
+  },
+  {
+   "id": "4892bae1-dd7",
+   "slot": "Dinner",
+   "title": "Garlic Parm Chicken",
+   "time": "19:50",
+   "mealId": "e9af5fa9-995",
+   "items": [
+    {
+     "ing": "d48b0e87-c56",
+     "name": "Chicken Breast Sains",
+     "g": 350,
+     "mode": "g",
+     "qty": 350,
+     "label": "350g",
+     "n": {
+      "kcal": 479.5,
+      "fat": 5.6,
+      "satfat": 1.75,
+      "carbs": 0,
+      "sugars": 0,
+      "fibre": 0,
+      "protein": 77,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "8d1b87da-285",
+     "name": "Tilda Basmati Rice",
+     "g": 50,
+     "mode": "g",
+     "qty": 50,
+     "label": "50g",
+     "n": {
+      "kcal": 175.5,
+      "fat": 0.4,
+      "satfat": 0.1,
+      "carbs": 38.85,
+      "sugars": 0.25,
+      "fibre": 0.5,
+      "protein": 3.9,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "444a4db7-43f",
+     "name": "Cream Elmlea Double",
+     "g": 20,
+     "mode": "g",
+     "qty": 20,
+     "label": "20g",
+     "n": {
+      "kcal": 59,
+      "fat": 6.2,
+      "satfat": 4.4,
+      "carbs": 0.64,
+      "sugars": 0.6,
+      "fibre": 0,
+      "protein": 0.36,
+      "salt": 0.02
+     }
+    },
+    {
+     "ing": "88bf5696-b8b",
+     "name": "Cream Cheese Light M&S",
+     "g": 20,
+     "mode": "g",
+     "qty": 20,
+     "label": "20g",
+     "n": {
+      "kcal": 32.4,
+      "fat": 2.3,
+      "satfat": 1.46,
+      "carbs": 1.18,
+      "sugars": 0.82,
+      "fibre": 0,
+      "protein": 1.76,
+      "salt": 0.07
+     }
+    },
+    {
+     "ing": "f9691344-18a",
+     "name": "Parm-reg powder",
+     "g": 10,
+     "mode": "g",
+     "qty": 10,
+     "label": "10g",
+     "n": {
+      "kcal": 40.2,
+      "fat": 2.97,
+      "satfat": 1.96,
+      "carbs": 0,
+      "sugars": 0,
+      "fibre": 0,
+      "protein": 3.24,
+      "salt": 0.163
+     }
+    },
+    {
+     "ing": "fd1953f6-9cb",
+     "name": "Onion",
+     "g": 55,
+     "mode": "unit",
+     "qty": 0.5,
+     "label": "0.5 pieces",
+     "n": {
+      "kcal": 22,
+      "fat": 0.05,
+      "satfat": 0,
+      "carbs": 5.15,
+      "sugars": 2.35,
+      "fibre": 0.95,
+      "protein": 0.6,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "7572822a-322",
+     "name": "Chopped Garlic (1 spoon = 20g)",
+     "g": 20,
+     "mode": "g",
+     "qty": 20,
+     "label": "20g",
+     "n": {
+      "kcal": 15.2,
+      "fat": 0,
+      "satfat": 0,
+      "carbs": 2.26,
+      "sugars": 0.14,
+      "fibre": 0,
+      "protein": 0.94,
+      "salt": 0
+     }
+    }
+   ]
   }
  ]
 }
