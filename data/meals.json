@@ -795,6 +795,27 @@
     "g": 50,
     "mode": "g",
     "qty": 50
+   },
+   {
+    "ing": "444a4db7-43f",
+    "name": "Cream Elmlea Double",
+    "g": 25,
+    "mode": "g",
+    "qty": 25
+   },
+   {
+    "ing": "88bf5696-b8b",
+    "name": "Cream Cheese Light M&S",
+    "g": 25,
+    "mode": "g",
+    "qty": 25
+   },
+   {
+    "ing": "f9691344-18a",
+    "name": "Parm-reg powder",
+    "g": 15,
+    "mode": "g",
+    "qty": 15
    }
   ]
  }
