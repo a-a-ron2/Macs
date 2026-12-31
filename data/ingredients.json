@@ -1316,5 +1316,22 @@
   },
   "unit": null,
   "updated": "2026-12-31"
+ },
+ {
+  "id": "444a4db7-43f",
+  "name": "Cream Elmlea Double",
+  "base": "g",
+  "per100": {
+   "kcal": 295,
+   "fat": 31,
+   "satfat": 22,
+   "carbs": 3.2,
+   "sugars": 3,
+   "fibre": 0,
+   "protein": 1.8,
+   "salt": 0.1
+  },
+  "unit": null,
+  "updated": "2026-12-31"
  }
 ]
