@@ -10690,6 +10690,32 @@
      }
     }
    ]
+  },
+  {
+   "id": "43551ff3-86d",
+   "slot": "Lunch",
+   "title": "",
+   "time": "14:45",
+   "items": [
+    {
+     "ing": "19735d9b-c43",
+     "name": "Popeyes 5+5 with hot honey",
+     "g": 100,
+     "mode": "g",
+     "qty": 100,
+     "label": "100g",
+     "n": {
+      "kcal": 1250.5,
+      "fat": 59.4,
+      "satfat": 20,
+      "carbs": 64.25,
+      "sugars": 2,
+      "fibre": 0,
+      "protein": 103.75,
+      "salt": 0
+     }
+    }
+   ]
   }
  ]
 }
