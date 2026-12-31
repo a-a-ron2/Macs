@@ -799,23 +799,23 @@
    {
     "ing": "444a4db7-43f",
     "name": "Cream Elmlea Double",
-    "g": 25,
+    "g": 20,
     "mode": "g",
-    "qty": 25
+    "qty": 20
    },
    {
     "ing": "88bf5696-b8b",
     "name": "Cream Cheese Light M&S",
-    "g": 25,
+    "g": 20,
     "mode": "g",
-    "qty": 25
+    "qty": 20
    },
    {
     "ing": "f9691344-18a",
     "name": "Parm-reg powder",
-    "g": 15,
+    "g": 10,
     "mode": "g",
-    "qty": 15
+    "qty": 10
    }
   ]
  }
