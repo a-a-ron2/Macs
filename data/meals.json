@@ -777,5 +777,25 @@
     "qty": 100
    }
   ]
+ },
+ {
+  "id": "e9af5fa9-995",
+  "name": "Garlic Parm Chicken",
+  "items": [
+   {
+    "ing": "d48b0e87-c56",
+    "name": "Chicken Breast Sains",
+    "g": 350,
+    "mode": "g",
+    "qty": 350
+   },
+   {
+    "ing": "8d1b87da-285",
+    "name": "Tilda Basmati Rice",
+    "g": 50,
+    "mode": "g",
+    "qty": 50
+   }
+  ]
  }
 ]
