@@ -816,6 +816,20 @@
     "g": 10,
     "mode": "g",
     "qty": 10
+   },
+   {
+    "ing": "fd1953f6-9cb",
+    "name": "Onion",
+    "g": 55,
+    "mode": "unit",
+    "qty": 0.5
+   },
+   {
+    "ing": "7572822a-322",
+    "name": "Chopped Garlic (1 spoon = 20g)",
+    "g": 20,
+    "mode": "g",
+    "qty": 20
    }
   ]
  }
