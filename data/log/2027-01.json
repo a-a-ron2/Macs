@@ -160,6 +160,32 @@
      }
     }
    ]
+  },
+  {
+   "id": "3879bf82-4de",
+   "slot": "Dinner",
+   "title": "",
+   "time": "18:42",
+   "items": [
+    {
+     "ing": "a7d6b0fc-53f",
+     "name": "Danish Maple Pecan Plait",
+     "g": 1,
+     "mode": "unit",
+     "qty": 1,
+     "label": "1 Piece",
+     "n": {
+      "kcal": 392,
+      "fat": 27.2,
+      "satfat": 11.2,
+      "carbs": 31.5,
+      "sugars": 9.4,
+      "fibre": 1.5,
+      "protein": 4.5,
+      "salt": 0.33
+     }
+    }
+   ]
   }
  ]
 }
