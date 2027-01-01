@@ -1333,5 +1333,25 @@
   },
   "unit": null,
   "updated": "2026-12-31"
+ },
+ {
+  "id": "8018f9be-14d",
+  "name": "Banana",
+  "base": "g",
+  "per100": {
+   "kcal": 88.983,
+   "fat": 0.339,
+   "satfat": 0,
+   "carbs": 22.881,
+   "sugars": 12.203,
+   "fibre": 2.627,
+   "protein": 1.102,
+   "salt": 0
+  },
+  "unit": {
+   "name": "Piece",
+   "g": 118
+  },
+  "updated": "2027-01-01"
  }
 ]
