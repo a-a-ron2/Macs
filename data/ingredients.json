@@ -1,0 +1,1377 @@
+[
+ {
+  "id": "d5da7301-000",
+  "name": "Scottish Oats Sains",
+  "base": "g",
+  "per100": {
+   "kcal": 362,
+   "fat": 6.6,
+   "satfat": 1.3,
+   "carbs": 59.9,
+   "sugars": 0.9,
+   "fibre": 9.6,
+   "protein": 11,
+   "salt": 0
+  },
+  "unit": null,
+  "updated": "2026-11-22"
+ },
+ {
+  "id": "ae23fcfe-451",
+  "name": "Whole Milk Sains",
+  "base": "ml",
+  "per100": {
+   "kcal": 66,
+   "fat": 3.7,
+   "satfat": 2.4,
+   "carbs": 4.7,
+   "sugars": 4.7,
+   "fibre": 0,
+   "protein": 3.5,
+   "salt": 0.11
+  },
+  "unit": null,
+  "updated": "2026-11-22"
+ },
+ {
+  "id": "0440f034-206",
+  "name": "Biscoff Spread",
+  "base": "g",
+  "per100": {
+   "kcal": 586.667,
+   "fat": 38,
+   "satfat": 7.333,
+   "carbs": 56.667,
+   "sugars": 36.667,
+   "fibre": 0.667,
+   "protein": 2.667,
+   "salt": 0.533
+  },
+  "unit": null,
+  "updated": "2026-11-22"
+ },
+ {
+  "id": "651906f8-b39",
+  "name": "Tesco plain Naan",
+  "base": "g",
+  "per100": {
+   "kcal": 267,
+   "fat": 5,
+   "satfat": 0.6,
+   "carbs": 45.8,
+   "sugars": 2.8,
+   "fibre": 4.3,
+   "protein": 7.7,
+   "salt": 0.44
+  },
+  "unit": null,
+  "updated": "2026-11-22"
+ },
+ {
+  "id": "a01e217e-a4c",
+  "name": "M&S Chicken TM",
+  "base": "g",
+  "per100": {
+   "kcal": 158,
+   "fat": 9.5,
+   "satfat": 3.9,
+   "carbs": 4.2,
+   "sugars": 2.7,
+   "fibre": 0.9,
+   "protein": 13.5,
+   "salt": 0.7
+  },
+  "unit": null,
+  "updated": "2026-11-22"
+ },
+ {
+  "id": "3dd41a3c-983",
+  "name": "0% Gr yogurt Fage",
+  "base": "g",
+  "per100": {
+   "kcal": 54,
+   "fat": 0,
+   "satfat": 0,
+   "carbs": 3,
+   "sugars": 3,
+   "fibre": 0,
+   "protein": 10.3,
+   "salt": 0.1
+  },
+  "unit": null,
+  "updated": "2026-11-26"
+ },
+ {
+  "id": "8d1b87da-285",
+  "name": "Tilda Basmati Rice",
+  "base": "g",
+  "per100": {
+   "kcal": 351,
+   "fat": 0.8,
+   "satfat": 0.2,
+   "carbs": 77.7,
+   "sugars": 0.5,
+   "fibre": 1,
+   "protein": 7.8,
+   "salt": 0
+  },
+  "unit": null,
+  "updated": "2026-11-22"
+ },
+ {
+  "id": "d48b0e87-c56",
+  "name": "Chicken Breast Sains",
+  "base": "g",
+  "per100": {
+   "kcal": 137,
+   "fat": 1.6,
+   "satfat": 0.5,
+   "carbs": 0,
+   "sugars": 0,
+   "fibre": 0,
+   "protein": 22,
+   "salt": 0
+  },
+  "unit": null,
+  "updated": "2026-12-03"
+ },
+ {
+  "id": "79510e50-76b",
+  "name": "Popeyes 8 piece + large Cajun fries",
+  "base": "g",
+  "per100": {
+   "kcal": 1500,
+   "fat": 0,
+   "satfat": 0,
+   "carbs": 0,
+   "sugars": 0,
+   "fibre": 0,
+   "protein": 150,
+   "salt": 0
+  },
+  "unit": null,
+  "updated": "2026-11-23"
+ },
+ {
+  "id": "60a5186a-fda",
+  "name": "Chipotle peppers in Adobo",
+  "base": "g",
+  "per100": {
+   "kcal": 100,
+   "fat": 5,
+   "satfat": 0,
+   "carbs": 13.333,
+   "sugars": 10,
+   "fibre": 6.667,
+   "protein": 0,
+   "salt": 0
+  },
+  "unit": null,
+  "updated": "2026-11-26"
+ },
+ {
+  "id": "7572822a-322",
+  "name": "Chopped Garlic (1 spoon = 20g)",
+  "base": "g",
+  "per100": {
+   "kcal": 76,
+   "fat": 0,
+   "satfat": 0,
+   "carbs": 11.3,
+   "sugars": 0.7,
+   "fibre": 0,
+   "protein": 4.7,
+   "salt": 0
+  },
+  "unit": null,
+  "updated": "2026-11-26"
+ },
+ {
+  "id": "704be3fb-408",
+  "name": "Canned Sweet Corn M&S",
+  "base": "g",
+  "per100": {
+   "kcal": 77,
+   "fat": 1.8,
+   "satfat": 0.4,
+   "carbs": 11,
+   "sugars": 5,
+   "fibre": 2.8,
+   "protein": 2.7,
+   "salt": 0
+  },
+  "unit": null,
+  "updated": "2026-11-26"
+ },
+ {
+  "id": "7ef0fcec-9e3",
+  "name": "Tomato",
+  "base": "g",
+  "per100": {
+   "kcal": 17.886,
+   "fat": 0.163,
+   "satfat": 0,
+   "carbs": 3.902,
+   "sugars": 2.602,
+   "fibre": 1.22,
+   "protein": 0.894,
+   "salt": 0
+  },
+  "unit": {
+   "name": "Piece",
+   "g": 123
+  },
+  "updated": "2026-11-26"
+ },
+ {
+  "id": "fd1953f6-9cb",
+  "name": "Onion",
+  "base": "g",
+  "per100": {
+   "kcal": 40,
+   "fat": 0.091,
+   "satfat": 0,
+   "carbs": 9.364,
+   "sugars": 4.273,
+   "fibre": 1.727,
+   "protein": 1.091,
+   "salt": 0
+  },
+  "unit": {
+   "name": "piece",
+   "g": 110
+  },
+  "updated": "2026-11-26"
+ },
+ {
+  "id": "efe28e86-296",
+  "name": "Black Beans Canned Sains",
+  "base": "g",
+  "per100": {
+   "kcal": 106,
+   "fat": 0.8,
+   "satfat": 0.2,
+   "carbs": 13.8,
+   "sugars": 0.5,
+   "fibre": 7.7,
+   "protein": 7.1,
+   "salt": 0.02
+  },
+  "unit": null,
+  "updated": "2026-11-26"
+ },
+ {
+  "id": "30d248cf-ed7",
+  "name": "Avocado",
+  "base": "g",
+  "per100": {
+   "kcal": 160,
+   "fat": 14.667,
+   "satfat": 2.133,
+   "carbs": 8.533,
+   "sugars": 0.467,
+   "fibre": 6.733,
+   "protein": 2,
+   "salt": 0
+  },
+  "unit": {
+   "name": "piece",
+   "g": 150
+  },
+  "updated": "2026-11-26"
+ },
+ {
+  "id": "c78965c7-e3e",
+  "name": "Canola oil (1 spoon = 8g)",
+  "base": "ml",
+  "per100": {
+   "kcal": 828,
+   "fat": 92,
+   "satfat": 7,
+   "carbs": 0,
+   "sugars": 0,
+   "fibre": 0,
+   "protein": 0,
+   "salt": 0
+  },
+  "unit": null,
+  "updated": "2026-11-26"
+ },
+ {
+  "id": "87472676-10a",
+  "name": "Sesame oil M&S (1 spoon = 7.5g)",
+  "base": "ml",
+  "per100": {
+   "kcal": 827,
+   "fat": 91.9,
+   "satfat": 13.4,
+   "carbs": 0,
+   "sugars": 0,
+   "fibre": 0,
+   "protein": 0,
+   "salt": 0
+  },
+  "unit": null,
+  "updated": "2026-11-26"
+ },
+ {
+  "id": "3bc92613-7e7",
+  "name": "Cumin 1 spoon = 5g",
+  "base": "g",
+  "per100": {
+   "kcal": 375,
+   "fat": 22.3,
+   "satfat": 1.5,
+   "carbs": 44.2,
+   "sugars": 2.3,
+   "fibre": 10.5,
+   "protein": 17.8,
+   "salt": 0
+  },
+  "unit": null,
+  "updated": "2026-11-26"
+ },
+ {
+  "id": "7418b860-908",
+  "name": "Oregano 1 spoon = 1g",
+  "base": "g",
+  "per100": {
+   "kcal": 265,
+   "fat": 4.3,
+   "satfat": 1.6,
+   "carbs": 68.9,
+   "sugars": 4.1,
+   "fibre": 42.5,
+   "protein": 9,
+   "salt": 0
+  },
+  "unit": null,
+  "updated": "2026-11-26"
+ },
+ {
+  "id": "246c409a-ce0",
+  "name": "Paprika 1 spoon = 5g",
+  "base": "g",
+  "per100": {
+   "kcal": 282,
+   "fat": 12.9,
+   "satfat": 2.9,
+   "carbs": 54,
+   "sugars": 10.3,
+   "fibre": 34.9,
+   "protein": 14.1,
+   "salt": 0
+  },
+  "unit": null,
+  "updated": "2026-11-26"
+ },
+ {
+  "id": "5c03a020-5d3",
+  "name": "Lime Juice 1 spoon = 5g",
+  "base": "ml",
+  "per100": {
+   "kcal": 25,
+   "fat": 0,
+   "satfat": 0,
+   "carbs": 8.4,
+   "sugars": 1.7,
+   "fibre": 0.4,
+   "protein": 0.4,
+   "salt": 0
+  },
+  "unit": null,
+  "updated": "2026-11-26"
+ },
+ {
+  "id": "6cc6eaaf-1f8",
+  "name": "Salt (1 spoon=15g)",
+  "base": "g",
+  "per100": {
+   "kcal": 0,
+   "fat": 0,
+   "satfat": 0,
+   "carbs": 0,
+   "sugars": 0,
+   "fibre": 0,
+   "protein": 0,
+   "salt": 0
+  },
+  "unit": null,
+  "updated": "2026-11-26"
+ },
+ {
+  "id": "9b1537a5-6fe",
+  "name": "Black Pepper (1 spoon = 6g)",
+  "base": "g",
+  "per100": {
+   "kcal": 251,
+   "fat": 3.3,
+   "satfat": 1.4,
+   "carbs": 63.9,
+   "sugars": 0.6,
+   "fibre": 25.3,
+   "protein": 10.4,
+   "salt": 0
+  },
+  "unit": null,
+  "updated": "2026-11-26"
+ },
+ {
+  "id": "d412d30c-775",
+  "name": "Pasta M&S dry weight",
+  "base": "g",
+  "per100": {
+   "kcal": 353,
+   "fat": 1.4,
+   "satfat": 0.3,
+   "carbs": 71.4,
+   "sugars": 1.9,
+   "fibre": 3,
+   "protein": 12.2,
+   "salt": 0
+  },
+  "unit": null,
+  "updated": "2026-11-26"
+ },
+ {
+  "id": "f9691344-18a",
+  "name": "Parm-reg powder",
+  "base": "g",
+  "per100": {
+   "kcal": 402,
+   "fat": 29.7,
+   "satfat": 19.6,
+   "carbs": 0,
+   "sugars": 0,
+   "fibre": 0,
+   "protein": 32.4,
+   "salt": 1.63
+  },
+  "unit": null,
+  "updated": "2026-11-26"
+ },
+ {
+  "id": "65756920-3bf",
+  "name": "Cream Cheese Philly",
+  "base": "g",
+  "per100": {
+   "kcal": 226,
+   "fat": 21,
+   "satfat": 14,
+   "carbs": 4.3,
+   "sugars": 4.3,
+   "fibre": 0,
+   "protein": 5.4,
+   "salt": 0.75
+  },
+  "unit": null,
+  "updated": "2026-11-26"
+ },
+ {
+  "id": "44fd553c-622",
+  "name": "Passata Sains",
+  "base": "g",
+  "per100": {
+   "kcal": 31,
+   "fat": 0.8,
+   "satfat": 0.4,
+   "carbs": 4.2,
+   "sugars": 3.7,
+   "fibre": 0,
+   "protein": 1.5,
+   "salt": 0.03
+  },
+  "unit": null,
+  "updated": "2026-11-26"
+ },
+ {
+  "id": "4765e180-2e2",
+  "name": "Sundried Tomato Paste M&S",
+  "base": "g",
+  "per100": {
+   "kcal": 492,
+   "fat": 45.9,
+   "satfat": 4.9,
+   "carbs": 14.9,
+   "sugars": 11.1,
+   "fibre": 3.8,
+   "protein": 3,
+   "salt": 2.45
+  },
+  "unit": null,
+  "updated": "2026-11-26"
+ },
+ {
+  "id": "88d1eeb5-75d",
+  "name": "Cucumber with skin",
+  "base": "g",
+  "per100": {
+   "kcal": 15,
+   "fat": 0,
+   "satfat": 0,
+   "carbs": 3.6,
+   "sugars": 1.7,
+   "fibre": 0.5,
+   "protein": 0.7,
+   "salt": 0
+  },
+  "unit": null,
+  "updated": "2026-11-26"
+ },
+ {
+  "id": "ed7b11af-2ed",
+  "name": "Lemon juice (1spoon = 5g)",
+  "base": "g",
+  "per100": {
+   "kcal": 22,
+   "fat": 0.2,
+   "satfat": 0.02,
+   "carbs": 6.9,
+   "sugars": 2.5,
+   "fibre": 0.3,
+   "protein": 0.4,
+   "salt": 0
+  },
+  "unit": null,
+  "updated": "2026-11-26"
+ },
+ {
+  "id": "ac107db3-ef1",
+  "name": "Dill",
+  "base": "g",
+  "per100": {
+   "kcal": 0,
+   "fat": 0,
+   "satfat": 0,
+   "carbs": 0,
+   "sugars": 0,
+   "fibre": 0,
+   "protein": 0,
+   "salt": 0
+  },
+  "unit": null,
+  "updated": "2026-11-26"
+ },
+ {
+  "id": "d2b420f4-3ed",
+  "name": "Mint",
+  "base": "g",
+  "per100": {
+   "kcal": 0,
+   "fat": 0,
+   "satfat": 0,
+   "carbs": 0,
+   "sugars": 0,
+   "fibre": 0,
+   "protein": 0,
+   "salt": 0
+  },
+  "unit": null,
+  "updated": "2026-11-26"
+ },
+ {
+  "id": "38859c8f-d0e",
+  "name": "Feta",
+  "base": "g",
+  "per100": {
+   "kcal": 265,
+   "fat": 21.5,
+   "satfat": 14.9,
+   "carbs": 4.1,
+   "sugars": 4.1,
+   "fibre": 0,
+   "protein": 14.2,
+   "salt": 2.5
+  },
+  "unit": null,
+  "updated": "2026-11-26"
+ },
+ {
+  "id": "547a7e32-255",
+  "name": "Mayo Hellman's Light",
+  "base": "g",
+  "per100": {
+   "kcal": 266,
+   "fat": 26,
+   "satfat": 2.6,
+   "carbs": 6.1,
+   "sugars": 2.3,
+   "fibre": 0,
+   "protein": 0,
+   "salt": 1.7
+  },
+  "unit": null,
+  "updated": "2026-11-26"
+ },
+ {
+  "id": "630243bf-bd8",
+  "name": "White Wine Vinegar",
+  "base": "g",
+  "per100": {
+   "kcal": 21,
+   "fat": 0,
+   "satfat": 0,
+   "carbs": 0.7,
+   "sugars": 0,
+   "fibre": 0,
+   "protein": 0,
+   "salt": 0
+  },
+  "unit": null,
+  "updated": "2026-11-26"
+ },
+ {
+  "id": "201fb2f4-cb6",
+  "name": "Soy Sauce Light Sains (1 spoon = 7.5g)",
+  "base": "g",
+  "per100": {
+   "kcal": 64,
+   "fat": 0,
+   "satfat": 0,
+   "carbs": 12.2,
+   "sugars": 10.5,
+   "fibre": 0,
+   "protein": 3.8,
+   "salt": 20.05
+  },
+  "unit": null,
+  "updated": "2026-11-26"
+ },
+ {
+  "id": "0724a8aa-7d9",
+  "name": "Teriyaki Sauce",
+  "base": "ml",
+  "per100": {
+   "kcal": 219,
+   "fat": 0.5,
+   "satfat": 0.1,
+   "carbs": 51.2,
+   "sugars": 48.7,
+   "fibre": 0.5,
+   "protein": 2.2,
+   "salt": 3.93
+  },
+  "unit": null,
+  "updated": "2026-11-26"
+ },
+ {
+  "id": "7b454b5b-f35",
+  "name": "Spinach M&S",
+  "base": "g",
+  "per100": {
+   "kcal": 19,
+   "fat": 0.6,
+   "satfat": 0,
+   "carbs": 0,
+   "sugars": 0,
+   "fibre": 1.2,
+   "protein": 2.6,
+   "salt": 0.08
+  },
+  "unit": null,
+  "updated": "2026-11-26"
+ },
+ {
+  "id": "d87817fa-ba6",
+  "name": "Coriander (1 spoon = 4g)",
+  "base": "g",
+  "per100": {
+   "kcal": 298,
+   "fat": 17.8,
+   "satfat": 0.99,
+   "carbs": 54.9,
+   "sugars": 0,
+   "fibre": 41.9,
+   "protein": 12.4,
+   "salt": 0
+  },
+  "unit": null,
+  "updated": "2026-11-26"
+ },
+ {
+  "id": "ba6e7a8f-792",
+  "name": "Gochujang",
+  "base": "g",
+  "per100": {
+   "kcal": 231,
+   "fat": 3,
+   "satfat": 0.5,
+   "carbs": 43,
+   "sugars": 20,
+   "fibre": 3.8,
+   "protein": 6,
+   "salt": 6.8
+  },
+  "unit": null,
+  "updated": "2026-11-26"
+ },
+ {
+  "id": "a583917a-59a",
+  "name": "Honey Rowse (1 spoon = 10g)",
+  "base": "g",
+  "per100": {
+   "kcal": 329,
+   "fat": 0,
+   "satfat": 0,
+   "carbs": 81.5,
+   "sugars": 80.8,
+   "fibre": 0,
+   "protein": 0,
+   "salt": 0
+  },
+  "unit": null,
+  "updated": "2026-11-26"
+ },
+ {
+  "id": "2fbb8471-4ae",
+  "name": "M&S Trifle",
+  "base": "g",
+  "per100": {
+   "kcal": 154,
+   "fat": 7.3,
+   "satfat": 4.4,
+   "carbs": 19.1,
+   "sugars": 12.3,
+   "fibre": 0.6,
+   "protein": 2.7,
+   "salt": 0.18
+  },
+  "unit": null,
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "1b9e9e5f-a08",
+  "name": "Popeyes 5 piece tenders",
+  "base": "g",
+  "per100": {
+   "kcal": 375,
+   "fat": 13.5,
+   "satfat": 0,
+   "carbs": 7.5,
+   "sugars": 8,
+   "fibre": 0,
+   "protein": 57.3,
+   "salt": 0
+  },
+  "unit": null,
+  "updated": "2026-11-28"
+ },
+ {
+  "id": "1e01de1e-1fd",
+  "name": "Condensed milk",
+  "base": "g",
+  "per100": {
+   "kcal": 322,
+   "fat": 8,
+   "satfat": 0,
+   "carbs": 55,
+   "sugars": 0,
+   "fibre": 0,
+   "protein": 7.5,
+   "salt": 0
+  },
+  "unit": null,
+  "updated": "2026-11-29"
+ },
+ {
+  "id": "582b712f-9fa",
+  "name": "Sains Pain Au Raisin",
+  "base": "g",
+  "per100": {
+   "kcal": 284,
+   "fat": 10.7,
+   "satfat": 7.1,
+   "carbs": 40.1,
+   "sugars": 16.2,
+   "fibre": 1.7,
+   "protein": 6,
+   "salt": 0.7
+  },
+  "unit": null,
+  "updated": "2026-11-29"
+ },
+ {
+  "id": "aa505fb0-b02",
+  "name": "35g Protein shake",
+  "base": "g",
+  "per100": {
+   "kcal": 215,
+   "fat": 0.7,
+   "satfat": 0.3,
+   "carbs": 17.2,
+   "sugars": 17.2,
+   "fibre": 0,
+   "protein": 35,
+   "salt": 0.36
+  },
+  "unit": null,
+  "updated": "2026-11-29"
+ },
+ {
+  "id": "8b17ec9b-6ff",
+  "name": "Nescafé Latte",
+  "base": "g",
+  "per100": {
+   "kcal": 75,
+   "fat": 2.2,
+   "satfat": 1.9,
+   "carbs": 11.4,
+   "sugars": 7,
+   "fibre": 0.5,
+   "protein": 1.9,
+   "salt": 0.26
+  },
+  "unit": null,
+  "updated": "2026-11-30"
+ },
+ {
+  "id": "ccde8591-a2d",
+  "name": "Nescafé Cappuccino",
+  "base": "g",
+  "per100": {
+   "kcal": 61,
+   "fat": 2.2,
+   "satfat": 1.9,
+   "carbs": 7.7,
+   "sugars": 4,
+   "fibre": 0.8,
+   "protein": 2,
+   "salt": 0.24
+  },
+  "unit": null,
+  "updated": "2026-11-30"
+ },
+ {
+  "id": "9d96683e-89f",
+  "name": "Bagel original ny 1bagel= 88g",
+  "base": "g",
+  "per100": {
+   "kcal": 265,
+   "fat": 1.6,
+   "satfat": 0.3,
+   "carbs": 51.5,
+   "sugars": 4.3,
+   "fibre": 3.2,
+   "protein": 9.4,
+   "salt": 0.62
+  },
+  "unit": null,
+  "updated": "2026-12-01"
+ },
+ {
+  "id": "22edf9de-f0e",
+  "name": "Popeyes 8 piece tenders",
+  "base": "g",
+  "per100": {
+   "kcal": 946,
+   "fat": 47.5,
+   "satfat": 16,
+   "carbs": 51.4,
+   "sugars": 0.8,
+   "fibre": 8.8,
+   "protein": 83,
+   "salt": 10.4
+  },
+  "unit": null,
+  "updated": "2026-12-01"
+ },
+ {
+  "id": "5388ff4a-b42",
+  "name": "Magnum White Choc bar",
+  "base": "ml",
+  "per100": {
+   "kcal": 226,
+   "fat": 14,
+   "satfat": 9.8,
+   "carbs": 22,
+   "sugars": 18,
+   "fibre": 0,
+   "protein": 3.1,
+   "salt": 0.1
+  },
+  "unit": null,
+  "updated": "2026-12-02"
+ },
+ {
+  "id": "9e3a6d75-abe",
+  "name": "Olive oil EV (1 spoon = 8g)",
+  "base": "g",
+  "per100": {
+   "kcal": 823,
+   "fat": 91.4,
+   "satfat": 15.4,
+   "carbs": 0,
+   "sugars": 0,
+   "fibre": 0,
+   "protein": 0,
+   "salt": 0
+  },
+  "unit": null,
+  "updated": "2026-12-03"
+ },
+ {
+  "id": "129b091c-66f",
+  "name": "Coke orig",
+  "base": "g",
+  "per100": {
+   "kcal": 139,
+   "fat": 0,
+   "satfat": 0,
+   "carbs": 35,
+   "sugars": 35,
+   "fibre": 0,
+   "protein": 0,
+   "salt": 0
+  },
+  "unit": null,
+  "updated": "2026-12-05"
+ },
+ {
+  "id": "e6a40977-c19",
+  "name": "Kokkoro Chicken Katsu s",
+  "base": "g",
+  "per100": {
+   "kcal": 520,
+   "fat": 18,
+   "satfat": 0,
+   "carbs": 62,
+   "sugars": 0,
+   "fibre": 0,
+   "protein": 24,
+   "salt": 0
+  },
+  "unit": null,
+  "updated": "2026-12-06"
+ },
+ {
+  "id": "0d93ee45-635",
+  "name": "Hatter Reg Crème Brûlée latte",
+  "base": "g",
+  "per100": {
+   "kcal": 240,
+   "fat": 7,
+   "satfat": 0,
+   "carbs": 34,
+   "sugars": 0,
+   "fibre": 0,
+   "protein": 9,
+   "salt": 0
+  },
+  "unit": null,
+  "updated": "2026-12-06"
+ },
+ {
+  "id": "346d4a2c-b49",
+  "name": "Fanta regular",
+  "base": "g",
+  "per100": {
+   "kcal": 63,
+   "fat": 0,
+   "satfat": 0,
+   "carbs": 4.5,
+   "sugars": 4.4,
+   "fibre": 0,
+   "protein": 0,
+   "salt": 0
+  },
+  "unit": null,
+  "updated": "2026-12-06"
+ },
+ {
+  "id": "fa1d13a7-20f",
+  "name": "ON 50g protein",
+  "base": "g",
+  "per100": {
+   "kcal": 290,
+   "fat": 1,
+   "satfat": 0.5,
+   "carbs": 20,
+   "sugars": 20,
+   "fibre": 0,
+   "protein": 50,
+   "salt": 0
+  },
+  "unit": null,
+  "updated": "2026-12-06"
+ },
+ {
+  "id": "103bea91-20d",
+  "name": "Salmon Sains",
+  "base": "g",
+  "per100": {
+   "kcal": 231,
+   "fat": 15.3,
+   "satfat": 2.6,
+   "carbs": 0,
+   "sugars": 0,
+   "fibre": 0,
+   "protein": 21,
+   "salt": 0
+  },
+  "unit": null,
+  "updated": "2026-12-10"
+ },
+ {
+  "id": "88bf5696-b8b",
+  "name": "Cream Cheese Light M&S",
+  "base": "g",
+  "per100": {
+   "kcal": 162,
+   "fat": 11.5,
+   "satfat": 7.3,
+   "carbs": 5.9,
+   "sugars": 4.1,
+   "fibre": 0,
+   "protein": 8.8,
+   "salt": 0.35
+  },
+  "unit": null,
+  "updated": "2026-12-15"
+ },
+ {
+  "id": "3a715624-772",
+  "name": "Blueberries",
+  "base": "g",
+  "per100": {
+   "kcal": 57,
+   "fat": 0.33,
+   "satfat": 0.03,
+   "carbs": 14.5,
+   "sugars": 10,
+   "fibre": 2.4,
+   "protein": 0.74,
+   "salt": 0.01
+  },
+  "unit": null,
+  "updated": "2026-12-15"
+ },
+ {
+  "id": "e9b59e93-976",
+  "name": "Naan Tesco clay oven",
+  "base": "g",
+  "per100": {
+   "kcal": 251,
+   "fat": 4.5,
+   "satfat": 0.6,
+   "carbs": 43.3,
+   "sugars": 2.8,
+   "fibre": 2.4,
+   "protein": 8.1,
+   "salt": 1.08
+  },
+  "unit": null,
+  "updated": "2026-12-15"
+ },
+ {
+  "id": "160ed6ea-bcd",
+  "name": "Popeyes ranch dip",
+  "base": "g",
+  "per100": {
+   "kcal": 529,
+   "fat": 55.4,
+   "satfat": 4,
+   "carbs": 6.3,
+   "sugars": 3.7,
+   "fibre": 0,
+   "protein": 1.2,
+   "salt": 1.62
+  },
+  "unit": null,
+  "updated": "2026-12-16"
+ },
+ {
+  "id": "73ceefd8-fb7",
+  "name": "Trifle pot strawberry M&S",
+  "base": "g",
+  "per100": {
+   "kcal": 148,
+   "fat": 6.3,
+   "satfat": 3.8,
+   "carbs": 19.9,
+   "sugars": 12.4,
+   "fibre": 0.6,
+   "protein": 2.7,
+   "salt": 0.2
+  },
+  "unit": null,
+  "updated": "2026-12-18"
+ },
+ {
+  "id": "eaf1cd02-9ad",
+  "name": "Sprite",
+  "base": "ml",
+  "per100": {
+   "kcal": 19,
+   "fat": 0,
+   "satfat": 0,
+   "carbs": 4.4,
+   "sugars": 4.4,
+   "fibre": 0,
+   "protein": 0,
+   "salt": 0
+  },
+  "unit": null,
+  "updated": "2026-12-20"
+ },
+ {
+  "id": "eaf4f6aa-549",
+  "name": "Black Grapes Sains",
+  "base": "g",
+  "per100": {
+   "kcal": 69,
+   "fat": 0.2,
+   "satfat": 0,
+   "carbs": 18.1,
+   "sugars": 15.5,
+   "fibre": 0.9,
+   "protein": 0.7,
+   "salt": 0
+  },
+  "unit": null,
+  "updated": "2026-12-20"
+ },
+ {
+  "id": "0680593f-d24",
+  "name": "Mango",
+  "base": "g",
+  "per100": {
+   "kcal": 60,
+   "fat": 0.4,
+   "satfat": 0,
+   "carbs": 15,
+   "sugars": 13.7,
+   "fibre": 1.6,
+   "protein": 0.8,
+   "salt": 0
+  },
+  "unit": null,
+  "updated": "2026-12-20"
+ },
+ {
+  "id": "651fedb7-b02",
+  "name": "Ice cream sandwich Oreo",
+  "base": "g",
+  "per100": {
+   "kcal": 206,
+   "fat": 8.7,
+   "satfat": 5.9,
+   "carbs": 28,
+   "sugars": 16,
+   "fibre": 1.2,
+   "protein": 3.4,
+   "salt": 0.41
+  },
+  "unit": null,
+  "updated": "2026-12-21"
+ },
+ {
+  "id": "04ed75e5-bfe",
+  "name": "Ham and Cheese toastie train station",
+  "base": "g",
+  "per100": {
+   "kcal": 325,
+   "fat": 12,
+   "satfat": 0,
+   "carbs": 36,
+   "sugars": 0,
+   "fibre": 0,
+   "protein": 17,
+   "salt": 0
+  },
+  "unit": null,
+  "updated": "2026-12-21"
+ },
+ {
+  "id": "84cb04e3-e15",
+  "name": "Cantaloupe",
+  "base": "g",
+  "per100": {
+   "kcal": 34,
+   "fat": 0.2,
+   "satfat": 0,
+   "carbs": 8.2,
+   "sugars": 7.9,
+   "fibre": 0.9,
+   "protein": 0.8,
+   "salt": 0
+  },
+  "unit": null,
+  "updated": "2026-12-22"
+ },
+ {
+  "id": "4728079d-2a3",
+  "name": "Flatbread olive oil and garlic m&s",
+  "base": "g",
+  "per100": {
+   "kcal": 324,
+   "fat": 12.7,
+   "satfat": 2,
+   "carbs": 42.1,
+   "sugars": 2.2,
+   "fibre": 2.3,
+   "protein": 9.1,
+   "salt": 0.78
+  },
+  "unit": null,
+  "updated": "2026-12-28"
+ },
+ {
+  "id": "fbce55c6-057",
+  "name": "Sticky toffee pudding m&s",
+  "base": "g",
+  "per100": {
+   "kcal": 345,
+   "fat": 14.1,
+   "satfat": 8.5,
+   "carbs": 50.2,
+   "sugars": 34.6,
+   "fibre": 2.2,
+   "protein": 3.3,
+   "salt": 0.68
+  },
+  "unit": null,
+  "updated": "2026-12-28"
+ },
+ {
+  "id": "bd9ee14a-e89",
+  "name": "Chocolate Mousse Trifle",
+  "base": "g",
+  "per100": {
+   "kcal": 299,
+   "fat": 23.2,
+   "satfat": 14,
+   "carbs": 18.1,
+   "sugars": 13.8,
+   "fibre": 1.5,
+   "protein": 3.6,
+   "salt": 0.2
+  },
+  "unit": null,
+  "updated": "2026-12-29"
+ },
+ {
+  "id": "3f666091-2ca",
+  "name": "Sun-dried tomatoes (drained) M&S",
+  "base": "g",
+  "per100": {
+   "kcal": 202,
+   "fat": 12.7,
+   "satfat": 2.1,
+   "carbs": 13.4,
+   "sugars": 13.4,
+   "fibre": 6.2,
+   "protein": 5.4,
+   "salt": 2.78
+  },
+  "unit": null,
+  "updated": "2026-12-29"
+ },
+ {
+  "id": "e0c608aa-ac2",
+  "name": "Wingstop 12 piece original and Louisiana",
+  "base": "g",
+  "per100": {
+   "kcal": 984,
+   "fat": 56.4,
+   "satfat": 15,
+   "carbs": 57.6,
+   "sugars": 1.2,
+   "fibre": 3.6,
+   "protein": 56.4,
+   "salt": 8.4
+  },
+  "unit": null,
+  "updated": "2026-12-29"
+ },
+ {
+  "id": "19735d9b-c43",
+  "name": "Popeyes 5+5 with hot honey",
+  "base": "g",
+  "per100": {
+   "kcal": 1250.5,
+   "fat": 59.4,
+   "satfat": 20,
+   "carbs": 64.25,
+   "sugars": 2,
+   "fibre": 0,
+   "protein": 103.75,
+   "salt": 0
+  },
+  "unit": null,
+  "updated": "2026-12-30"
+ },
+ {
+  "id": "4645dbb3-8c1",
+  "name": "Chicken stock knorr (1 pot)",
+  "base": "g",
+  "per100": {
+   "kcal": 24,
+   "fat": 0,
+   "satfat": 0,
+   "carbs": 2.4,
+   "sugars": 0,
+   "fibre": 0,
+   "protein": 0,
+   "salt": 4.4
+  },
+  "unit": null,
+  "updated": "2026-12-31"
+ },
+ {
+  "id": "444a4db7-43f",
+  "name": "Cream Elmlea Double",
+  "base": "g",
+  "per100": {
+   "kcal": 295,
+   "fat": 31,
+   "satfat": 22,
+   "carbs": 3.2,
+   "sugars": 3,
+   "fibre": 0,
+   "protein": 1.8,
+   "salt": 0.1
+  },
+  "unit": null,
+  "updated": "2026-12-31"
+ },
+ {
+  "id": "8018f9be-14d",
+  "name": "Banana",
+  "base": "g",
+  "per100": {
+   "kcal": 88.983,
+   "fat": 0.339,
+   "satfat": 0,
+   "carbs": 22.881,
+   "sugars": 12.203,
+   "fibre": 2.627,
+   "protein": 1.102,
+   "salt": 0
+  },
+  "unit": {
+   "name": "Piece",
+   "g": 118
+  },
+  "updated": "2027-01-01"
+ },
+ {
+  "id": "a7d6b0fc-53f",
+  "name": "Danish Maple Pecan Plait",
+  "base": "g",
+  "per100": {
+   "kcal": 39200,
+   "fat": 2720,
+   "satfat": 1120,
+   "carbs": 3150,
+   "sugars": 940,
+   "fibre": 150,
+   "protein": 450,
+   "salt": 33
+  },
+  "unit": {
+   "name": "Piece",
+   "g": 1
+  },
+  "updated": "2027-01-01"
+ }
+]

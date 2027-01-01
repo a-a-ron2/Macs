@@ -1,0 +1,836 @@
+[
+ {
+  "id": "1590e60a-93e",
+  "name": "Breakfast Oats + Biscoff",
+  "items": [
+   {
+    "ing": "0440f034-206",
+    "name": "Biscoff Spread",
+    "g": 15,
+    "mode": "g",
+    "qty": 15
+   },
+   {
+    "ing": "d5da7301-000",
+    "name": "Scottish Oats Sains",
+    "g": 60,
+    "mode": "g",
+    "qty": 60
+   },
+   {
+    "ing": "ae23fcfe-451",
+    "name": "Whole Milk Sains",
+    "g": 200,
+    "mode": "g",
+    "qty": 200
+   }
+  ]
+ },
+ {
+  "id": "9b7cdb68-6b0",
+  "name": "Chipotle Chicken Rice Bowl",
+  "items": [
+   {
+    "ing": "8d1b87da-285",
+    "name": "Tilda Basmati Rice",
+    "g": 70,
+    "mode": "g",
+    "qty": 70
+   },
+   {
+    "ing": "d48b0e87-c56",
+    "name": "Chicken Breast Sains",
+    "g": 350,
+    "mode": "g",
+    "qty": 350
+   },
+   {
+    "ing": "60a5186a-fda",
+    "name": "Chipotle peppers in Adobo",
+    "g": 35,
+    "mode": "g",
+    "qty": 35
+   },
+   {
+    "ing": "7572822a-322",
+    "name": "Chopped Garlic (1 spoon = 20g)",
+    "g": 15,
+    "mode": "g",
+    "qty": 15
+   },
+   {
+    "ing": "704be3fb-408",
+    "name": "Canned Sweet Corn M&S",
+    "g": 15,
+    "mode": "g",
+    "qty": 15
+   },
+   {
+    "ing": "7ef0fcec-9e3",
+    "name": "Tomato",
+    "g": 62,
+    "mode": "g",
+    "qty": 62
+   },
+   {
+    "ing": "fd1953f6-9cb",
+    "name": "Onion",
+    "g": 27.5,
+    "mode": "g",
+    "qty": 27.5
+   },
+   {
+    "ing": "efe28e86-296",
+    "name": "Black Beans Canned Sains",
+    "g": 50,
+    "mode": "g",
+    "qty": 50
+   },
+   {
+    "ing": "30d248cf-ed7",
+    "name": "Avocado",
+    "g": 25,
+    "mode": "g",
+    "qty": 25
+   },
+   {
+    "ing": "3bc92613-7e7",
+    "name": "Cumin 1 spoon = 5g",
+    "g": 10,
+    "mode": "g",
+    "qty": 10
+   },
+   {
+    "ing": "7418b860-908",
+    "name": "Oregano 1 spoon = 1g",
+    "g": 2,
+    "mode": "g",
+    "qty": 2
+   },
+   {
+    "ing": "246c409a-ce0",
+    "name": "Paprika 1 spoon = 5g",
+    "g": 10,
+    "mode": "g",
+    "qty": 10
+   },
+   {
+    "ing": "5c03a020-5d3",
+    "name": "Lime Juice 1 spoon = 5g",
+    "g": 20,
+    "mode": "g",
+    "qty": 20
+   },
+   {
+    "ing": "6cc6eaaf-1f8",
+    "name": "Salt (1 spoon=15g)",
+    "g": 15,
+    "mode": "g",
+    "qty": 15
+   },
+   {
+    "ing": "9b1537a5-6fe",
+    "name": "Black Pepper (1 spoon = 6g)",
+    "g": 6,
+    "mode": "g",
+    "qty": 6
+   },
+   {
+    "ing": "9e3a6d75-abe",
+    "name": "Olive oil EV (1 spoon = 8g)",
+    "g": 4,
+    "mode": "g",
+    "qty": 4
+   }
+  ]
+ },
+ {
+  "id": "deb5e298-13f",
+  "name": "Chicken Pasta",
+  "items": [
+   {
+    "ing": "d48b0e87-c56",
+    "name": "Chicken Breast Sains",
+    "g": 350,
+    "mode": "g",
+    "qty": 350
+   },
+   {
+    "ing": "d412d30c-775",
+    "name": "Pasta M&S dry weight",
+    "g": 50,
+    "mode": "g",
+    "qty": 50
+   },
+   {
+    "ing": "246c409a-ce0",
+    "name": "Paprika 1 spoon = 5g",
+    "g": 5,
+    "mode": "g",
+    "qty": 5
+   },
+   {
+    "ing": "7418b860-908",
+    "name": "Oregano 1 spoon = 1g",
+    "g": 1,
+    "mode": "g",
+    "qty": 1
+   },
+   {
+    "ing": "9b1537a5-6fe",
+    "name": "Black Pepper (1 spoon = 6g)",
+    "g": 3,
+    "mode": "g",
+    "qty": 3
+   },
+   {
+    "ing": "6cc6eaaf-1f8",
+    "name": "Salt (1 spoon=15g)",
+    "g": 7.5,
+    "mode": "g",
+    "qty": 7.5
+   },
+   {
+    "ing": "7572822a-322",
+    "name": "Chopped Garlic (1 spoon = 20g)",
+    "g": 15,
+    "mode": "g",
+    "qty": 15
+   },
+   {
+    "ing": "4765e180-2e2",
+    "name": "Sundried Tomato Paste M&S",
+    "g": 25,
+    "mode": "g",
+    "qty": 25
+   },
+   {
+    "ing": "44fd553c-622",
+    "name": "Passata Sains",
+    "g": 125,
+    "mode": "g",
+    "qty": 125
+   },
+   {
+    "ing": "88bf5696-b8b",
+    "name": "Cream Cheese Light M&S",
+    "g": 50,
+    "mode": "g",
+    "qty": 50
+   },
+   {
+    "ing": "f9691344-18a",
+    "name": "Parm-reg powder",
+    "g": 10,
+    "mode": "g",
+    "qty": 10
+   },
+   {
+    "ing": "7b454b5b-f35",
+    "name": "Spinach M&S",
+    "g": 65,
+    "mode": "g",
+    "qty": 65
+   }
+  ]
+ },
+ {
+  "id": "933b8f3a-e6b",
+  "name": "Chicken Shawarma Bowl",
+  "items": [
+   {
+    "ing": "d48b0e87-c56",
+    "name": "Chicken Breast Sains",
+    "g": 350,
+    "mode": "g",
+    "qty": 350
+   },
+   {
+    "ing": "8d1b87da-285",
+    "name": "Tilda Basmati Rice",
+    "g": 70,
+    "mode": "g",
+    "qty": 70
+   },
+   {
+    "ing": "3dd41a3c-983",
+    "name": "0% Gr yogurt Fage",
+    "g": 50,
+    "mode": "g",
+    "qty": 50
+   },
+   {
+    "ing": "d87817fa-ba6",
+    "name": "Coriander (1 spoon = 4g)",
+    "g": 4,
+    "mode": "g",
+    "qty": 4
+   },
+   {
+    "ing": "3bc92613-7e7",
+    "name": "Cumin 1 spoon = 5g",
+    "g": 5,
+    "mode": "g",
+    "qty": 5
+   },
+   {
+    "ing": "246c409a-ce0",
+    "name": "Paprika 1 spoon = 5g",
+    "g": 10,
+    "mode": "g",
+    "qty": 10
+   },
+   {
+    "ing": "9b1537a5-6fe",
+    "name": "Black Pepper (1 spoon = 6g)",
+    "g": 3,
+    "mode": "g",
+    "qty": 3
+   },
+   {
+    "ing": "6cc6eaaf-1f8",
+    "name": "Salt (1 spoon=15g)",
+    "g": 7.5,
+    "mode": "g",
+    "qty": 7.5
+   },
+   {
+    "ing": "ed7b11af-2ed",
+    "name": "Lemon juice (1spoon = 5g)",
+    "g": 10,
+    "mode": "g",
+    "qty": 10
+   },
+   {
+    "ing": "fd1953f6-9cb",
+    "name": "Onion",
+    "g": 27.5,
+    "mode": "g",
+    "qty": 27.5
+   },
+   {
+    "ing": "88d1eeb5-75d",
+    "name": "Cucumber with skin",
+    "g": 50,
+    "mode": "g",
+    "qty": 50
+   },
+   {
+    "ing": "7ef0fcec-9e3",
+    "name": "Tomato",
+    "g": 62,
+    "mode": "g",
+    "qty": 62
+   },
+   {
+    "ing": "3dd41a3c-983",
+    "name": "0% Gr yogurt Fage",
+    "g": 75,
+    "mode": "g",
+    "qty": 75
+   },
+   {
+    "ing": "7572822a-322",
+    "name": "Chopped Garlic (1 spoon = 20g)",
+    "g": 10,
+    "mode": "g",
+    "qty": 10
+   }
+  ]
+ },
+ {
+  "id": "e14816b7-015",
+  "name": "Korean Chicken Rice Bowl",
+  "items": [
+   {
+    "ing": "d48b0e87-c56",
+    "name": "Sains Chicken Breast",
+    "g": 400,
+    "mode": "g",
+    "qty": 400
+   },
+   {
+    "ing": "8d1b87da-285",
+    "name": "Tilda Basmati Rice",
+    "g": 100,
+    "mode": "g",
+    "qty": 100
+   },
+   {
+    "ing": "ba6e7a8f-792",
+    "name": "Gochujang",
+    "g": 40,
+    "mode": "g",
+    "qty": 40
+   },
+   {
+    "ing": "201fb2f4-cb6",
+    "name": "Light Soy Sauce (1 spoon = 7.5g)",
+    "g": 17,
+    "mode": "g",
+    "qty": 17
+   },
+   {
+    "ing": "a583917a-59a",
+    "name": "Honey Rowse (1 spoon = 10g)",
+    "g": 10,
+    "mode": "g",
+    "qty": 10
+   },
+   {
+    "ing": "630243bf-bd8",
+    "name": "White Wine Vinegar",
+    "g": 15,
+    "mode": "g",
+    "qty": 15
+   },
+   {
+    "ing": "87472676-10a",
+    "name": "Sesame oil M&S (1 spoon = 7.5g)",
+    "g": 10,
+    "mode": "g",
+    "qty": 10
+   },
+   {
+    "ing": "7572822a-322",
+    "name": "Chopped Garlic (1 spoon = 20g)",
+    "g": 15,
+    "mode": "g",
+    "qty": 15
+   },
+   {
+    "ing": "9b1537a5-6fe",
+    "name": "Black Pepper (1 spoon = 6g)",
+    "g": 3,
+    "mode": "g",
+    "qty": 3
+   },
+   {
+    "ing": "88d1eeb5-75d",
+    "name": "Cucumber with skin",
+    "g": 50,
+    "mode": "g",
+    "qty": 50
+   }
+  ]
+ },
+ {
+  "id": "18edf788-225",
+  "name": "Peruvian Chicken and rice bowl",
+  "items": [
+   {
+    "ing": "d48b0e87-c56",
+    "name": "Chicken Breast Sains",
+    "g": 350,
+    "mode": "g",
+    "qty": 350
+   },
+   {
+    "ing": "8d1b87da-285",
+    "name": "Tilda Basmati Rice",
+    "g": 70,
+    "mode": "g",
+    "qty": 70
+   },
+   {
+    "ing": "7572822a-322",
+    "name": "Chopped Garlic (1 spoon = 20g)",
+    "g": 10,
+    "mode": "g",
+    "qty": 10
+   },
+   {
+    "ing": "5c03a020-5d3",
+    "name": "Lime Juice 1 spoon = 5g",
+    "g": 20,
+    "mode": "g",
+    "qty": 20
+   },
+   {
+    "ing": "201fb2f4-cb6",
+    "name": "Soy Sauce Light Sains (1 spoon = 7.5g)",
+    "g": 3.8,
+    "mode": "g",
+    "qty": 3.8
+   },
+   {
+    "ing": "3bc92613-7e7",
+    "name": "Cumin 1 spoon = 5g",
+    "g": 2.5,
+    "mode": "g",
+    "qty": 2.5
+   },
+   {
+    "ing": "246c409a-ce0",
+    "name": "Paprika 1 spoon = 5g",
+    "g": 2.5,
+    "mode": "g",
+    "qty": 2.5
+   },
+   {
+    "ing": "7418b860-908",
+    "name": "Oregano 1 spoon = 1g",
+    "g": 0.5,
+    "mode": "g",
+    "qty": 0.5
+   },
+   {
+    "ing": "d87817fa-ba6",
+    "name": "Coriander (1 spoon = 4g)",
+    "g": 1,
+    "mode": "g",
+    "qty": 1
+   },
+   {
+    "ing": "9b1537a5-6fe",
+    "name": "Black Pepper (1 spoon = 6g)",
+    "g": 1.5,
+    "mode": "g",
+    "qty": 1.5
+   },
+   {
+    "ing": "6cc6eaaf-1f8",
+    "name": "Salt (1 spoon=15g)",
+    "g": 7.5,
+    "mode": "g",
+    "qty": 7.5
+   },
+   {
+    "ing": "3dd41a3c-983",
+    "name": "0% Gr yogurt Fage",
+    "g": 75,
+    "mode": "g",
+    "qty": 75
+   },
+   {
+    "ing": "547a7e32-255",
+    "name": "Mayo Hellman's Light",
+    "g": 15,
+    "mode": "g",
+    "qty": 15
+   },
+   {
+    "ing": "7572822a-322",
+    "name": "Chopped Garlic (1 spoon = 20g)",
+    "g": 5,
+    "mode": "g",
+    "qty": 5
+   },
+   {
+    "ing": "5c03a020-5d3",
+    "name": "Lime Juice 1 spoon = 5g",
+    "g": 10,
+    "mode": "g",
+    "qty": 10
+   },
+   {
+    "ing": "9e3a6d75-abe",
+    "name": "Olive oil EV (1 spoon = 8g)",
+    "g": 4,
+    "mode": "g",
+    "qty": 4
+   },
+   {
+    "ing": "fd1953f6-9cb",
+    "name": "Onion",
+    "g": 27.5,
+    "mode": "g",
+    "qty": 27.5
+   },
+   {
+    "ing": "88d1eeb5-75d",
+    "name": "Cucumber with skin",
+    "g": 50,
+    "mode": "g",
+    "qty": 50
+   },
+   {
+    "ing": "7ef0fcec-9e3",
+    "name": "Tomato",
+    "g": 62,
+    "mode": "g",
+    "qty": 62
+   },
+   {
+    "ing": "9e3a6d75-abe",
+    "name": "Olive oil EV (1 spoon = 8g)",
+    "g": 4,
+    "mode": "g",
+    "qty": 4
+   }
+  ]
+ },
+ {
+  "id": "ec7477e5-359",
+  "name": "Chicken Souvlaki Bowl",
+  "items": [
+   {
+    "ing": "d48b0e87-c56",
+    "name": "Chicken Breast Sains",
+    "g": 350,
+    "mode": "g",
+    "qty": 350
+   },
+   {
+    "ing": "8d1b87da-285",
+    "name": "Tilda Basmati Rice",
+    "g": 70,
+    "mode": "g",
+    "qty": 70
+   },
+   {
+    "ing": "3dd41a3c-983",
+    "name": "0% Gr yogurt Fage",
+    "g": 30,
+    "mode": "g",
+    "qty": 30
+   },
+   {
+    "ing": "ed7b11af-2ed",
+    "name": "Lemon juice (1spoon = 5g)",
+    "g": 50,
+    "mode": "g",
+    "qty": 50
+   },
+   {
+    "ing": "7572822a-322",
+    "name": "Chopped Garlic (1 spoon = 20g)",
+    "g": 15,
+    "mode": "g",
+    "qty": 15
+   },
+   {
+    "ing": "7418b860-908",
+    "name": "Oregano 1 spoon = 1g",
+    "g": 1,
+    "mode": "g",
+    "qty": 1
+   },
+   {
+    "ing": "246c409a-ce0",
+    "name": "Paprika 1 spoon = 5g",
+    "g": 5,
+    "mode": "g",
+    "qty": 5
+   },
+   {
+    "ing": "3bc92613-7e7",
+    "name": "Cumin 1 spoon = 5g",
+    "g": 1.3,
+    "mode": "g",
+    "qty": 1.3
+   },
+   {
+    "ing": "9b1537a5-6fe",
+    "name": "Black Pepper (1 spoon = 6g)",
+    "g": 1.5,
+    "mode": "g",
+    "qty": 1.5
+   },
+   {
+    "ing": "6cc6eaaf-1f8",
+    "name": "Salt (1 spoon=15g)",
+    "g": 7.5,
+    "mode": "g",
+    "qty": 7.5
+   },
+   {
+    "ing": "3dd41a3c-983",
+    "name": "0% Gr yogurt Fage",
+    "g": 75,
+    "mode": "g",
+    "qty": 75
+   },
+   {
+    "ing": "88d1eeb5-75d",
+    "name": "Cucumber with skin",
+    "g": 50,
+    "mode": "g",
+    "qty": 50
+   },
+   {
+    "ing": "7ef0fcec-9e3",
+    "name": "Tomato",
+    "g": 62,
+    "mode": "g",
+    "qty": 62
+   },
+   {
+    "ing": "88d1eeb5-75d",
+    "name": "Cucumber with skin",
+    "g": 50,
+    "mode": "g",
+    "qty": 50
+   },
+   {
+    "ing": "fd1953f6-9cb",
+    "name": "Onion",
+    "g": 27.5,
+    "mode": "g",
+    "qty": 27.5
+   },
+   {
+    "ing": "38859c8f-d0e",
+    "name": "Feta",
+    "g": 50,
+    "mode": "g",
+    "qty": 50
+   },
+   {
+    "ing": "9e3a6d75-abe",
+    "name": "Olive oil EV (1 spoon = 8g)",
+    "g": 4,
+    "mode": "g",
+    "qty": 4
+   }
+  ]
+ },
+ {
+  "id": "1e6482e6-9c7",
+  "name": "Plain Oatmeal",
+  "items": [
+   {
+    "ing": "d5da7301-000",
+    "name": "Scottish Oats Sains",
+    "g": 30,
+    "mode": "g",
+    "qty": 30
+   },
+   {
+    "ing": "ae23fcfe-451",
+    "name": "Whole Milk Sains",
+    "g": 100,
+    "mode": "g",
+    "qty": 100
+   }
+  ]
+ },
+ {
+  "id": "bfc3452f-859",
+  "name": "M&S strawberry trifle",
+  "items": [
+   {
+    "ing": "2fbb8471-4ae",
+    "name": "M&S Trifle",
+    "g": 600,
+    "mode": "g",
+    "qty": 600
+   }
+  ]
+ },
+ {
+  "id": "8c6814f2-a67",
+  "name": "Popeyes 5 piece",
+  "items": [
+   {
+    "ing": "1b9e9e5f-a08",
+    "name": "Popeyes 5 piece tenders",
+    "g": 100,
+    "mode": "g",
+    "qty": 100
+   }
+  ]
+ },
+ {
+  "id": "83414eed-82e",
+  "name": "Small Coffee",
+  "items": [
+   {
+    "ing": "ae23fcfe-451",
+    "name": "Whole Milk Sains",
+    "g": 200,
+    "mode": "g",
+    "qty": 200
+   },
+   {
+    "ing": "1e01de1e-1fd",
+    "name": "Condensed milk",
+    "g": 15,
+    "mode": "g",
+    "qty": 15
+   }
+  ]
+ },
+ {
+  "id": "8d501636-bb9",
+  "name": "Teriyaki Salmon",
+  "items": [
+   {
+    "ing": "103bea91-20d",
+    "name": "Salmon Sains",
+    "g": 240,
+    "mode": "g",
+    "qty": 240
+   },
+   {
+    "ing": "8d1b87da-285",
+    "name": "Tilda Basmati Rice",
+    "g": 70,
+    "mode": "g",
+    "qty": 70
+   },
+   {
+    "ing": "0724a8aa-7d9",
+    "name": "Teriyaki Sauce",
+    "g": 100,
+    "mode": "g",
+    "qty": 100
+   }
+  ]
+ },
+ {
+  "id": "e9af5fa9-995",
+  "name": "Garlic Parm Chicken",
+  "items": [
+   {
+    "ing": "d48b0e87-c56",
+    "name": "Chicken Breast Sains",
+    "g": 350,
+    "mode": "g",
+    "qty": 350
+   },
+   {
+    "ing": "8d1b87da-285",
+    "name": "Tilda Basmati Rice",
+    "g": 50,
+    "mode": "g",
+    "qty": 50
+   },
+   {
+    "ing": "444a4db7-43f",
+    "name": "Cream Elmlea Double",
+    "g": 20,
+    "mode": "g",
+    "qty": 20
+   },
+   {
+    "ing": "88bf5696-b8b",
+    "name": "Cream Cheese Light M&S",
+    "g": 20,
+    "mode": "g",
+    "qty": 20
+   },
+   {
+    "ing": "f9691344-18a",
+    "name": "Parm-reg powder",
+    "g": 10,
+    "mode": "g",
+    "qty": 10
+   },
+   {
+    "ing": "fd1953f6-9cb",
+    "name": "Onion",
+    "g": 55,
+    "mode": "unit",
+    "qty": 0.5
+   },
+   {
+    "ing": "7572822a-322",
+    "name": "Chopped Garlic (1 spoon = 20g)",
+    "g": 20,
+    "mode": "g",
+    "qty": 20
+   }
+  ]
+ }
+]

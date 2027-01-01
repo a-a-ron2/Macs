@@ -1,0 +1,1652 @@
+{
+ "2026-11-22": [
+  {
+   "id": "19e28004-e5d",
+   "slot": "Lunch",
+   "title": "Breakfast Oats",
+   "time": "11:24",
+   "mealId": "1590e60a-93e",
+   "items": [
+    {
+     "ing": "0440f034-206",
+     "name": "Biscoff Spread",
+     "g": 15,
+     "mode": "g",
+     "qty": 15,
+     "label": "15g",
+     "n": {
+      "kcal": 88,
+      "fat": 5.7,
+      "satfat": 1.1,
+      "carbs": 8.5,
+      "sugars": 5.5,
+      "fibre": 0.1,
+      "protein": 0.4,
+      "salt": 0.08
+     }
+    },
+    {
+     "ing": "d5da7301-000",
+     "name": "Scottish Oats Sains",
+     "g": 60,
+     "mode": "g",
+     "qty": 60,
+     "label": "60g",
+     "n": {
+      "kcal": 217.2,
+      "fat": 3.96,
+      "satfat": 0.78,
+      "carbs": 35.94,
+      "sugars": 0.54,
+      "fibre": 5.76,
+      "protein": 6.6,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "ae23fcfe-451",
+     "name": "Whole Milk Sains",
+     "g": 200,
+     "mode": "g",
+     "qty": 200,
+     "label": "200ml",
+     "n": {
+      "kcal": 132,
+      "fat": 7.4,
+      "satfat": 4.8,
+      "carbs": 9.4,
+      "sugars": 9.4,
+      "fibre": 0,
+      "protein": 7,
+      "salt": 0.22
+     }
+    }
+   ]
+  },
+  {
+   "id": "013eb97a-b84",
+   "slot": "Lunch",
+   "title": "",
+   "time": "14:45",
+   "items": [
+    {
+     "ing": "651906f8-b39",
+     "name": "Tesco plain Naan",
+     "g": 250,
+     "mode": "g",
+     "qty": 250,
+     "label": "250g",
+     "n": {
+      "kcal": 667.5,
+      "fat": 12.5,
+      "satfat": 1.5,
+      "carbs": 114.5,
+      "sugars": 7,
+      "fibre": 10.75,
+      "protein": 19.25,
+      "salt": 1.1
+     }
+    },
+    {
+     "ing": "a01e217e-a4c",
+     "name": "M&S Chicken TM",
+     "g": 460,
+     "mode": "g",
+     "qty": 460,
+     "label": "460g",
+     "n": {
+      "kcal": 726.8,
+      "fat": 43.7,
+      "satfat": 17.94,
+      "carbs": 19.32,
+      "sugars": 12.42,
+      "fibre": 4.14,
+      "protein": 62.1,
+      "salt": 3.22
+     }
+    }
+   ]
+  },
+  {
+   "id": "4903e5e8-be9",
+   "slot": "Dinner",
+   "title": "",
+   "time": "22:27",
+   "items": [
+    {
+     "ing": "d48b0e87-c56",
+     "name": "Sains Chicken Breast",
+     "g": 400,
+     "mode": "g",
+     "qty": 400,
+     "label": "400g",
+     "n": {
+      "kcal": 548,
+      "fat": 6.4,
+      "satfat": 2,
+      "carbs": 0,
+      "sugars": 0,
+      "fibre": 0,
+      "protein": 104,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "8d1b87da-285",
+     "name": "Tilda Basmati Rice",
+     "g": 40,
+     "mode": "g",
+     "qty": 40,
+     "label": "40g",
+     "n": {
+      "kcal": 140.4,
+      "fat": 0.32,
+      "satfat": 0.08,
+      "carbs": 31.08,
+      "sugars": 0.2,
+      "fibre": 0.4,
+      "protein": 3.12,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "3dd41a3c-983",
+     "name": "Fage 0% Gr yogurt",
+     "g": 225,
+     "mode": "g",
+     "qty": 225,
+     "label": "225g",
+     "n": {
+      "kcal": 121.5,
+      "fat": 0,
+      "satfat": 0,
+      "carbs": 6.75,
+      "sugars": 6.75,
+      "fibre": 0,
+      "protein": 23.175,
+      "salt": 0.225
+     }
+    }
+   ]
+  }
+ ],
+ "2026-11-23": [
+  {
+   "id": "6e58a15b-aff",
+   "slot": "Dinner",
+   "title": "",
+   "time": "17:45",
+   "items": [
+    {
+     "ing": "3dd41a3c-983",
+     "name": "Fage 0% Gr yogurt",
+     "g": 225,
+     "mode": "g",
+     "qty": 225,
+     "label": "225g",
+     "n": {
+      "kcal": 121.5,
+      "fat": 0,
+      "satfat": 0,
+      "carbs": 6.75,
+      "sugars": 6.75,
+      "fibre": 0,
+      "protein": 23.175,
+      "salt": 0.225
+     }
+    },
+    {
+     "ing": "8d1b87da-285",
+     "name": "Tilda Basmati Rice",
+     "g": 100,
+     "mode": "g",
+     "qty": 100,
+     "label": "100g",
+     "n": {
+      "kcal": 351,
+      "fat": 0.8,
+      "satfat": 0.2,
+      "carbs": 77.7,
+      "sugars": 0.5,
+      "fibre": 1,
+      "protein": 7.8,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "d48b0e87-c56",
+     "name": "Sains Chicken Breast",
+     "g": 400,
+     "mode": "g",
+     "qty": 400,
+     "label": "400g",
+     "n": {
+      "kcal": 548,
+      "fat": 6.4,
+      "satfat": 2,
+      "carbs": 0,
+      "sugars": 0,
+      "fibre": 0,
+      "protein": 104,
+      "salt": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "dc6c4429-082",
+   "slot": "Dinner",
+   "title": "",
+   "time": "18:37",
+   "items": [
+    {
+     "ing": "79510e50-76b",
+     "name": "Popeyes 8 piece + large Cajun fries",
+     "g": 100,
+     "mode": "g",
+     "qty": 100,
+     "label": "100g",
+     "n": {
+      "kcal": 1500,
+      "fat": 0,
+      "satfat": 0,
+      "carbs": 0,
+      "sugars": 0,
+      "fibre": 0,
+      "protein": 150,
+      "salt": 0
+     }
+    }
+   ]
+  }
+ ],
+ "2026-11-28": [
+  {
+   "id": "ffd96fdd-80a",
+   "slot": "Dinner",
+   "title": "Chipotle Chicken Rice Bowl",
+   "time": "17:23",
+   "mealId": "9b7cdb68-6b0",
+   "items": [
+    {
+     "ing": "8d1b87da-285",
+     "name": "Tilda Basmati Rice",
+     "g": 100,
+     "mode": "g",
+     "qty": 100,
+     "label": "100g",
+     "n": {
+      "kcal": 351,
+      "fat": 0.8,
+      "satfat": 0.2,
+      "carbs": 77.7,
+      "sugars": 0.5,
+      "fibre": 1,
+      "protein": 7.8,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "d48b0e87-c56",
+     "name": "Chicken Breast Sains",
+     "g": 400,
+     "mode": "g",
+     "qty": 400,
+     "label": "400g",
+     "n": {
+      "kcal": 548,
+      "fat": 6.4,
+      "satfat": 2,
+      "carbs": 0,
+      "sugars": 0,
+      "fibre": 0,
+      "protein": 104,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "60a5186a-fda",
+     "name": "Chipotle peppers in Adobo",
+     "g": 35,
+     "mode": "g",
+     "qty": 35,
+     "label": "35g",
+     "n": {
+      "kcal": 35,
+      "fat": 1.75,
+      "satfat": 0,
+      "carbs": 4.667,
+      "sugars": 3.5,
+      "fibre": 2.333,
+      "protein": 0,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "7572822a-322",
+     "name": "Chopped Garlic (1 spoon = 20g)",
+     "g": 15,
+     "mode": "g",
+     "qty": 15,
+     "label": "15g",
+     "n": {
+      "kcal": 11.4,
+      "fat": 0,
+      "satfat": 0,
+      "carbs": 1.695,
+      "sugars": 0.105,
+      "fibre": 0,
+      "protein": 0.705,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "c78965c7-e3e",
+     "name": "Canola oil (1 spoon = 8g)",
+     "g": 4,
+     "mode": "g",
+     "qty": 4,
+     "label": "4ml",
+     "n": {
+      "kcal": 33.12,
+      "fat": 3.68,
+      "satfat": 0.28,
+      "carbs": 0,
+      "sugars": 0,
+      "fibre": 0,
+      "protein": 0,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "704be3fb-408",
+     "name": "Canned Sweet Corn M&S",
+     "g": 15,
+     "mode": "g",
+     "qty": 15,
+     "label": "15g",
+     "n": {
+      "kcal": 11.55,
+      "fat": 0.27,
+      "satfat": 0.06,
+      "carbs": 1.65,
+      "sugars": 0.75,
+      "fibre": 0.42,
+      "protein": 0.405,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "7ef0fcec-9e3",
+     "name": "Tomato",
+     "g": 62,
+     "mode": "g",
+     "qty": 62,
+     "label": "62g",
+     "n": {
+      "kcal": 11.089,
+      "fat": 0.101,
+      "satfat": 0,
+      "carbs": 2.419,
+      "sugars": 1.613,
+      "fibre": 0.756,
+      "protein": 0.554,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "fd1953f6-9cb",
+     "name": "Onion",
+     "g": 27.5,
+     "mode": "g",
+     "qty": 27.5,
+     "label": "27.5g",
+     "n": {
+      "kcal": 11,
+      "fat": 0.025,
+      "satfat": 0,
+      "carbs": 2.575,
+      "sugars": 1.175,
+      "fibre": 0.475,
+      "protein": 0.3,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "efe28e86-296",
+     "name": "Black Beans Canned Sains",
+     "g": 50,
+     "mode": "g",
+     "qty": 50,
+     "label": "50g",
+     "n": {
+      "kcal": 53,
+      "fat": 0.4,
+      "satfat": 0.1,
+      "carbs": 6.9,
+      "sugars": 0.25,
+      "fibre": 3.85,
+      "protein": 3.55,
+      "salt": 0.01
+     }
+    },
+    {
+     "ing": "30d248cf-ed7",
+     "name": "Avocado",
+     "g": 25,
+     "mode": "g",
+     "qty": 25,
+     "label": "25g",
+     "n": {
+      "kcal": 40,
+      "fat": 3.667,
+      "satfat": 0.533,
+      "carbs": 2.133,
+      "sugars": 0.117,
+      "fibre": 1.683,
+      "protein": 0.5,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "3bc92613-7e7",
+     "name": "Cumin 1 spoon = 5g",
+     "g": 10,
+     "mode": "g",
+     "qty": 10,
+     "label": "10g",
+     "n": {
+      "kcal": 37.5,
+      "fat": 2.23,
+      "satfat": 0.15,
+      "carbs": 4.42,
+      "sugars": 0.23,
+      "fibre": 1.05,
+      "protein": 1.78,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "7418b860-908",
+     "name": "Oregano 1 spoon = 1g",
+     "g": 2,
+     "mode": "g",
+     "qty": 2,
+     "label": "2g",
+     "n": {
+      "kcal": 5.3,
+      "fat": 0.086,
+      "satfat": 0.032,
+      "carbs": 1.378,
+      "sugars": 0.082,
+      "fibre": 0.85,
+      "protein": 0.18,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "246c409a-ce0",
+     "name": "Paprika 1 spoon = 5g",
+     "g": 10,
+     "mode": "g",
+     "qty": 10,
+     "label": "10g",
+     "n": {
+      "kcal": 28.2,
+      "fat": 1.29,
+      "satfat": 0.29,
+      "carbs": 5.4,
+      "sugars": 1.03,
+      "fibre": 3.49,
+      "protein": 1.41,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "5c03a020-5d3",
+     "name": "Lime Juice 1 spoon = 5g",
+     "g": 20,
+     "mode": "g",
+     "qty": 20,
+     "label": "20ml",
+     "n": {
+      "kcal": 5,
+      "fat": 0,
+      "satfat": 0,
+      "carbs": 1.68,
+      "sugars": 0.34,
+      "fibre": 0.08,
+      "protein": 0.08,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "6cc6eaaf-1f8",
+     "name": "Salt (1 spoon=15g)",
+     "g": 15,
+     "mode": "g",
+     "qty": 15,
+     "label": "15g",
+     "n": {
+      "kcal": 0,
+      "fat": 0,
+      "satfat": 0,
+      "carbs": 0,
+      "sugars": 0,
+      "fibre": 0,
+      "protein": 0,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "9b1537a5-6fe",
+     "name": "Black Pepper (1 spoon = 6g)",
+     "g": 6,
+     "mode": "g",
+     "qty": 6,
+     "label": "6g",
+     "n": {
+      "kcal": 15.06,
+      "fat": 0.198,
+      "satfat": 0.084,
+      "carbs": 3.834,
+      "sugars": 0.036,
+      "fibre": 1.518,
+      "protein": 0.624,
+      "salt": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "f123f9f0-2d8",
+   "slot": "Dinner",
+   "title": "M&S strawberry trifle",
+   "time": "19:13",
+   "mealId": "bfc3452f-859",
+   "items": [
+    {
+     "ing": "2fbb8471-4ae",
+     "name": "M&S Trifle",
+     "g": 600,
+     "mode": "g",
+     "qty": 600,
+     "label": "600g",
+     "n": {
+      "kcal": 924,
+      "fat": 43.8,
+      "satfat": 26.4,
+      "carbs": 114.6,
+      "sugars": 73.8,
+      "fibre": 3.6,
+      "protein": 16.2,
+      "salt": 1.08
+     }
+    }
+   ]
+  },
+  {
+   "id": "f933dfaa-92d",
+   "slot": "Dinner",
+   "title": "Popeyes 5 piece",
+   "time": "19:39",
+   "mealId": "8c6814f2-a67",
+   "items": [
+    {
+     "ing": "1b9e9e5f-a08",
+     "name": "Popeyes 5 piece tenders",
+     "g": 100,
+     "mode": "g",
+     "qty": 100,
+     "label": "100g",
+     "n": {
+      "kcal": 375,
+      "fat": 13.5,
+      "satfat": 0,
+      "carbs": 7.5,
+      "sugars": 8,
+      "fibre": 0,
+      "protein": 57.3,
+      "salt": 0
+     }
+    }
+   ]
+  }
+ ],
+ "2026-11-29": [
+  {
+   "id": "92ddc950-d68",
+   "slot": "Lunch",
+   "title": "Small Coffee",
+   "time": "12:05",
+   "mealId": "83414eed-82e",
+   "items": [
+    {
+     "ing": "ae23fcfe-451",
+     "name": "Whole Milk Sains",
+     "g": 200,
+     "mode": "g",
+     "qty": 200,
+     "label": "200ml",
+     "n": {
+      "kcal": 132,
+      "fat": 7.4,
+      "satfat": 4.8,
+      "carbs": 9.4,
+      "sugars": 9.4,
+      "fibre": 0,
+      "protein": 7,
+      "salt": 0.22
+     }
+    },
+    {
+     "ing": "1e01de1e-1fd",
+     "name": "Condensed milk",
+     "g": 15,
+     "mode": "g",
+     "qty": 15,
+     "label": "15g",
+     "n": {
+      "kcal": 48.3,
+      "fat": 1.2,
+      "satfat": 0,
+      "carbs": 8.25,
+      "sugars": 0,
+      "fibre": 0,
+      "protein": 1.125,
+      "salt": 0
+     }
+    }
+   ]
+  },
+  {
+   "id": "247aa342-84c",
+   "slot": "Dinner",
+   "title": "",
+   "time": "19:38",
+   "items": [
+    {
+     "ing": "aa505fb0-b02",
+     "name": "35g Protein shake",
+     "g": 100,
+     "mode": "g",
+     "qty": 100,
+     "label": "100g",
+     "n": {
+      "kcal": 215,
+      "fat": 0.7,
+      "satfat": 0.3,
+      "carbs": 17.2,
+      "sugars": 17.2,
+      "fibre": 0,
+      "protein": 35,
+      "salt": 0.36
+     }
+    },
+    {
+     "ing": "582b712f-9fa",
+     "name": "Sains Pain Au Raisin",
+     "g": 100,
+     "mode": "g",
+     "qty": 100,
+     "label": "100g",
+     "n": {
+      "kcal": 284,
+      "fat": 10.7,
+      "satfat": 7.1,
+      "carbs": 40.1,
+      "sugars": 16.2,
+      "fibre": 1.7,
+      "protein": 6,
+      "salt": 0.7
+     }
+    }
+   ]
+  },
+  {
+   "id": "b47f7642-8bd",
+   "slot": "Dinner",
+   "title": "Chicken Souvlaki Bowl",
+   "time": "19:38",
+   "mealId": "ec7477e5-359",
+   "items": [
+    {
+     "ing": "d48b0e87-c56",
+     "name": "Chicken Breast Sains",
+     "g": 400,
+     "mode": "g",
+     "qty": 400,
+     "label": "400g",
+     "n": {
+      "kcal": 548,
+      "fat": 6.4,
+      "satfat": 2,
+      "carbs": 0,
+      "sugars": 0,
+      "fibre": 0,
+      "protein": 104,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "8d1b87da-285",
+     "name": "Tilda Basmati Rice",
+     "g": 70,
+     "mode": "g",
+     "qty": 70,
+     "label": "70g",
+     "n": {
+      "kcal": 245.7,
+      "fat": 0.56,
+      "satfat": 0.14,
+      "carbs": 54.39,
+      "sugars": 0.35,
+      "fibre": 0.7,
+      "protein": 5.46,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "3dd41a3c-983",
+     "name": "0% Gr yogurt Fage",
+     "g": 30,
+     "mode": "g",
+     "qty": 30,
+     "label": "30g",
+     "n": {
+      "kcal": 16.2,
+      "fat": 0,
+      "satfat": 0,
+      "carbs": 0.9,
+      "sugars": 0.9,
+      "fibre": 0,
+      "protein": 3.09,
+      "salt": 0.03
+     }
+    },
+    {
+     "ing": "c78965c7-e3e",
+     "name": "Canola oil (1 spoon = 8g)",
+     "g": 12,
+     "mode": "g",
+     "qty": 12,
+     "label": "12ml",
+     "n": {
+      "kcal": 99.36,
+      "fat": 11.04,
+      "satfat": 0.84,
+      "carbs": 0,
+      "sugars": 0,
+      "fibre": 0,
+      "protein": 0,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "ed7b11af-2ed",
+     "name": "Lemon juice (1spoon = 5g)",
+     "g": 50,
+     "mode": "g",
+     "qty": 50,
+     "label": "50g",
+     "n": {
+      "kcal": 11,
+      "fat": 0.1,
+      "satfat": 0.01,
+      "carbs": 3.45,
+      "sugars": 1.25,
+      "fibre": 0.15,
+      "protein": 0.2,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "7572822a-322",
+     "name": "Chopped Garlic (1 spoon = 20g)",
+     "g": 15,
+     "mode": "g",
+     "qty": 15,
+     "label": "15g",
+     "n": {
+      "kcal": 11.4,
+      "fat": 0,
+      "satfat": 0,
+      "carbs": 1.695,
+      "sugars": 0.105,
+      "fibre": 0,
+      "protein": 0.705,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "7418b860-908",
+     "name": "Oregano 1 spoon = 1g",
+     "g": 1,
+     "mode": "g",
+     "qty": 1,
+     "label": "1g",
+     "n": {
+      "kcal": 2.65,
+      "fat": 0.043,
+      "satfat": 0.016,
+      "carbs": 0.689,
+      "sugars": 0.041,
+      "fibre": 0.425,
+      "protein": 0.09,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "246c409a-ce0",
+     "name": "Paprika 1 spoon = 5g",
+     "g": 5,
+     "mode": "g",
+     "qty": 5,
+     "label": "5g",
+     "n": {
+      "kcal": 14.1,
+      "fat": 0.645,
+      "satfat": 0.145,
+      "carbs": 2.7,
+      "sugars": 0.515,
+      "fibre": 1.745,
+      "protein": 0.705,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "3bc92613-7e7",
+     "name": "Cumin 1 spoon = 5g",
+     "g": 1.3,
+     "mode": "g",
+     "qty": 1.3,
+     "label": "1.3g",
+     "n": {
+      "kcal": 4.875,
+      "fat": 0.29,
+      "satfat": 0.02,
+      "carbs": 0.575,
+      "sugars": 0.03,
+      "fibre": 0.137,
+      "protein": 0.231,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "9b1537a5-6fe",
+     "name": "Black Pepper (1 spoon = 6g)",
+     "g": 1.5,
+     "mode": "g",
+     "qty": 1.5,
+     "label": "1.5g",
+     "n": {
+      "kcal": 3.765,
+      "fat": 0.049,
+      "satfat": 0.021,
+      "carbs": 0.958,
+      "sugars": 0.009,
+      "fibre": 0.38,
+      "protein": 0.156,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "6cc6eaaf-1f8",
+     "name": "Salt (1 spoon=15g)",
+     "g": 7.5,
+     "mode": "g",
+     "qty": 7.5,
+     "label": "7.5g",
+     "n": {
+      "kcal": 0,
+      "fat": 0,
+      "satfat": 0,
+      "carbs": 0,
+      "sugars": 0,
+      "fibre": 0,
+      "protein": 0,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "3dd41a3c-983",
+     "name": "0% Gr yogurt Fage",
+     "g": 100,
+     "mode": "g",
+     "qty": 100,
+     "label": "100g",
+     "n": {
+      "kcal": 54,
+      "fat": 0,
+      "satfat": 0,
+      "carbs": 3,
+      "sugars": 3,
+      "fibre": 0,
+      "protein": 10.3,
+      "salt": 0.1
+     }
+    },
+    {
+     "ing": "88d1eeb5-75d",
+     "name": "Cucumber with skin",
+     "g": 50,
+     "mode": "g",
+     "qty": 50,
+     "label": "50g",
+     "n": {
+      "kcal": 7.5,
+      "fat": 0,
+      "satfat": 0,
+      "carbs": 1.8,
+      "sugars": 0.85,
+      "fibre": 0.25,
+      "protein": 0.35,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "7ef0fcec-9e3",
+     "name": "Tomato",
+     "g": 62,
+     "mode": "g",
+     "qty": 62,
+     "label": "62g",
+     "n": {
+      "kcal": 11.089,
+      "fat": 0.101,
+      "satfat": 0,
+      "carbs": 2.419,
+      "sugars": 1.613,
+      "fibre": 0.756,
+      "protein": 0.554,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "88d1eeb5-75d",
+     "name": "Cucumber with skin",
+     "g": 50,
+     "mode": "g",
+     "qty": 50,
+     "label": "50g",
+     "n": {
+      "kcal": 7.5,
+      "fat": 0,
+      "satfat": 0,
+      "carbs": 1.8,
+      "sugars": 0.85,
+      "fibre": 0.25,
+      "protein": 0.35,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "fd1953f6-9cb",
+     "name": "Onion",
+     "g": 27.5,
+     "mode": "g",
+     "qty": 27.5,
+     "label": "27.5g",
+     "n": {
+      "kcal": 11,
+      "fat": 0.025,
+      "satfat": 0,
+      "carbs": 2.575,
+      "sugars": 1.175,
+      "fibre": 0.475,
+      "protein": 0.3,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "38859c8f-d0e",
+     "name": "Feta",
+     "g": 50,
+     "mode": "g",
+     "qty": 50,
+     "label": "50g",
+     "n": {
+      "kcal": 132.5,
+      "fat": 10.75,
+      "satfat": 7.45,
+      "carbs": 2.05,
+      "sugars": 2.05,
+      "fibre": 0,
+      "protein": 7.1,
+      "salt": 1.25
+     }
+    }
+   ]
+  },
+  {
+   "id": "5c4cbcef-b7b",
+   "slot": "Dinner",
+   "title": "Decaf Coffee",
+   "time": "19:41",
+   "items": [
+    {
+     "ing": "ae23fcfe-451",
+     "name": "Whole Milk Sains",
+     "g": 250,
+     "mode": "g",
+     "qty": 250,
+     "label": "250ml",
+     "n": {
+      "kcal": 165,
+      "fat": 9.25,
+      "satfat": 6,
+      "carbs": 11.75,
+      "sugars": 11.75,
+      "fibre": 0,
+      "protein": 8.75,
+      "salt": 0.275
+     }
+    },
+    {
+     "ing": "1e01de1e-1fd",
+     "name": "Condensed milk",
+     "g": 50,
+     "mode": "g",
+     "qty": 50,
+     "label": "50g",
+     "n": {
+      "kcal": 161,
+      "fat": 4,
+      "satfat": 0,
+      "carbs": 27.5,
+      "sugars": 0,
+      "fibre": 0,
+      "protein": 3.75,
+      "salt": 0
+     }
+    }
+   ]
+  }
+ ],
+ "2026-11-30": [
+  {
+   "id": "f7cf3c3c-d75",
+   "slot": "Dinner",
+   "title": "Chicken Souvlaki Bowl",
+   "time": "18:53",
+   "mealId": "ec7477e5-359",
+   "items": [
+    {
+     "ing": "d48b0e87-c56",
+     "name": "Chicken Breast Sains",
+     "g": 400,
+     "mode": "g",
+     "qty": 400,
+     "label": "400g",
+     "n": {
+      "kcal": 548,
+      "fat": 6.4,
+      "satfat": 2,
+      "carbs": 0,
+      "sugars": 0,
+      "fibre": 0,
+      "protein": 104,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "8d1b87da-285",
+     "name": "Tilda Basmati Rice",
+     "g": 70,
+     "mode": "g",
+     "qty": 70,
+     "label": "70g",
+     "n": {
+      "kcal": 245.7,
+      "fat": 0.56,
+      "satfat": 0.14,
+      "carbs": 54.39,
+      "sugars": 0.35,
+      "fibre": 0.7,
+      "protein": 5.46,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "3dd41a3c-983",
+     "name": "0% Gr yogurt Fage",
+     "g": 30,
+     "mode": "g",
+     "qty": 30,
+     "label": "30g",
+     "n": {
+      "kcal": 16.2,
+      "fat": 0,
+      "satfat": 0,
+      "carbs": 0.9,
+      "sugars": 0.9,
+      "fibre": 0,
+      "protein": 3.09,
+      "salt": 0.03
+     }
+    },
+    {
+     "ing": "c78965c7-e3e",
+     "name": "Canola oil (1 spoon = 8g)",
+     "g": 12,
+     "mode": "g",
+     "qty": 12,
+     "label": "12ml",
+     "n": {
+      "kcal": 99.36,
+      "fat": 11.04,
+      "satfat": 0.84,
+      "carbs": 0,
+      "sugars": 0,
+      "fibre": 0,
+      "protein": 0,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "ed7b11af-2ed",
+     "name": "Lemon juice (1spoon = 5g)",
+     "g": 50,
+     "mode": "g",
+     "qty": 50,
+     "label": "50g",
+     "n": {
+      "kcal": 11,
+      "fat": 0.1,
+      "satfat": 0.01,
+      "carbs": 3.45,
+      "sugars": 1.25,
+      "fibre": 0.15,
+      "protein": 0.2,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "7572822a-322",
+     "name": "Chopped Garlic (1 spoon = 20g)",
+     "g": 15,
+     "mode": "g",
+     "qty": 15,
+     "label": "15g",
+     "n": {
+      "kcal": 11.4,
+      "fat": 0,
+      "satfat": 0,
+      "carbs": 1.695,
+      "sugars": 0.105,
+      "fibre": 0,
+      "protein": 0.705,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "7418b860-908",
+     "name": "Oregano 1 spoon = 1g",
+     "g": 1,
+     "mode": "g",
+     "qty": 1,
+     "label": "1g",
+     "n": {
+      "kcal": 2.65,
+      "fat": 0.043,
+      "satfat": 0.016,
+      "carbs": 0.689,
+      "sugars": 0.041,
+      "fibre": 0.425,
+      "protein": 0.09,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "246c409a-ce0",
+     "name": "Paprika 1 spoon = 5g",
+     "g": 5,
+     "mode": "g",
+     "qty": 5,
+     "label": "5g",
+     "n": {
+      "kcal": 14.1,
+      "fat": 0.645,
+      "satfat": 0.145,
+      "carbs": 2.7,
+      "sugars": 0.515,
+      "fibre": 1.745,
+      "protein": 0.705,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "3bc92613-7e7",
+     "name": "Cumin 1 spoon = 5g",
+     "g": 1.3,
+     "mode": "g",
+     "qty": 1.3,
+     "label": "1.3g",
+     "n": {
+      "kcal": 4.875,
+      "fat": 0.29,
+      "satfat": 0.02,
+      "carbs": 0.575,
+      "sugars": 0.03,
+      "fibre": 0.137,
+      "protein": 0.231,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "9b1537a5-6fe",
+     "name": "Black Pepper (1 spoon = 6g)",
+     "g": 1.5,
+     "mode": "g",
+     "qty": 1.5,
+     "label": "1.5g",
+     "n": {
+      "kcal": 3.765,
+      "fat": 0.049,
+      "satfat": 0.021,
+      "carbs": 0.958,
+      "sugars": 0.009,
+      "fibre": 0.38,
+      "protein": 0.156,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "6cc6eaaf-1f8",
+     "name": "Salt (1 spoon=15g)",
+     "g": 7.5,
+     "mode": "g",
+     "qty": 7.5,
+     "label": "7.5g",
+     "n": {
+      "kcal": 0,
+      "fat": 0,
+      "satfat": 0,
+      "carbs": 0,
+      "sugars": 0,
+      "fibre": 0,
+      "protein": 0,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "3dd41a3c-983",
+     "name": "0% Gr yogurt Fage",
+     "g": 100,
+     "mode": "g",
+     "qty": 100,
+     "label": "100g",
+     "n": {
+      "kcal": 54,
+      "fat": 0,
+      "satfat": 0,
+      "carbs": 3,
+      "sugars": 3,
+      "fibre": 0,
+      "protein": 10.3,
+      "salt": 0.1
+     }
+    },
+    {
+     "ing": "88d1eeb5-75d",
+     "name": "Cucumber with skin",
+     "g": 50,
+     "mode": "g",
+     "qty": 50,
+     "label": "50g",
+     "n": {
+      "kcal": 7.5,
+      "fat": 0,
+      "satfat": 0,
+      "carbs": 1.8,
+      "sugars": 0.85,
+      "fibre": 0.25,
+      "protein": 0.35,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "7ef0fcec-9e3",
+     "name": "Tomato",
+     "g": 62,
+     "mode": "g",
+     "qty": 62,
+     "label": "62g",
+     "n": {
+      "kcal": 11.089,
+      "fat": 0.101,
+      "satfat": 0,
+      "carbs": 2.419,
+      "sugars": 1.613,
+      "fibre": 0.756,
+      "protein": 0.554,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "88d1eeb5-75d",
+     "name": "Cucumber with skin",
+     "g": 50,
+     "mode": "g",
+     "qty": 50,
+     "label": "50g",
+     "n": {
+      "kcal": 7.5,
+      "fat": 0,
+      "satfat": 0,
+      "carbs": 1.8,
+      "sugars": 0.85,
+      "fibre": 0.25,
+      "protein": 0.35,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "fd1953f6-9cb",
+     "name": "Onion",
+     "g": 27.5,
+     "mode": "g",
+     "qty": 27.5,
+     "label": "27.5g",
+     "n": {
+      "kcal": 11,
+      "fat": 0.025,
+      "satfat": 0,
+      "carbs": 2.575,
+      "sugars": 1.175,
+      "fibre": 0.475,
+      "protein": 0.3,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "38859c8f-d0e",
+     "name": "Feta",
+     "g": 50,
+     "mode": "g",
+     "qty": 50,
+     "label": "50g",
+     "n": {
+      "kcal": 132.5,
+      "fat": 10.75,
+      "satfat": 7.45,
+      "carbs": 2.05,
+      "sugars": 2.05,
+      "fibre": 0,
+      "protein": 7.1,
+      "salt": 1.25
+     }
+    }
+   ]
+  },
+  {
+   "id": "13bd2557-1c6",
+   "slot": "Dinner",
+   "title": "",
+   "time": "18:54",
+   "items": [
+    {
+     "ing": "582b712f-9fa",
+     "name": "Sains Pain Au Raisin",
+     "g": 100,
+     "mode": "g",
+     "qty": 100,
+     "label": "100g",
+     "n": {
+      "kcal": 284,
+      "fat": 10.7,
+      "satfat": 7.1,
+      "carbs": 40.1,
+      "sugars": 16.2,
+      "fibre": 1.7,
+      "protein": 6,
+      "salt": 0.7
+     }
+    },
+    {
+     "ing": "8b17ec9b-6ff",
+     "name": "Nescafé Latte",
+     "g": 100,
+     "mode": "g",
+     "qty": 100,
+     "label": "100g",
+     "n": {
+      "kcal": 75,
+      "fat": 2.2,
+      "satfat": 1.9,
+      "carbs": 11.4,
+      "sugars": 7,
+      "fibre": 0.5,
+      "protein": 1.9,
+      "salt": 0.26
+     }
+    }
+   ]
+  },
+  {
+   "id": "11bb3098-475",
+   "slot": "Dinner",
+   "title": "Chicken Pasta",
+   "time": "22:04",
+   "mealId": "deb5e298-13f",
+   "items": [
+    {
+     "ing": "d48b0e87-c56",
+     "name": "Chicken Breast Sains",
+     "g": 400,
+     "mode": "g",
+     "qty": 400,
+     "label": "400g",
+     "n": {
+      "kcal": 548,
+      "fat": 6.4,
+      "satfat": 2,
+      "carbs": 0,
+      "sugars": 0,
+      "fibre": 0,
+      "protein": 104,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "d412d30c-775",
+     "name": "Pasta M&S dry weight",
+     "g": 100,
+     "mode": "g",
+     "qty": 100,
+     "label": "100g",
+     "n": {
+      "kcal": 353,
+      "fat": 1.4,
+      "satfat": 0.3,
+      "carbs": 71.4,
+      "sugars": 1.9,
+      "fibre": 3,
+      "protein": 12.2,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "246c409a-ce0",
+     "name": "Paprika 1 spoon = 5g",
+     "g": 5,
+     "mode": "g",
+     "qty": 5,
+     "label": "5g",
+     "n": {
+      "kcal": 14.1,
+      "fat": 0.645,
+      "satfat": 0.145,
+      "carbs": 2.7,
+      "sugars": 0.515,
+      "fibre": 1.745,
+      "protein": 0.705,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "7418b860-908",
+     "name": "Oregano 1 spoon = 1g",
+     "g": 1,
+     "mode": "g",
+     "qty": 1,
+     "label": "1g",
+     "n": {
+      "kcal": 2.65,
+      "fat": 0.043,
+      "satfat": 0.016,
+      "carbs": 0.689,
+      "sugars": 0.041,
+      "fibre": 0.425,
+      "protein": 0.09,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "9b1537a5-6fe",
+     "name": "Black Pepper (1 spoon = 6g)",
+     "g": 3,
+     "mode": "g",
+     "qty": 3,
+     "label": "3g",
+     "n": {
+      "kcal": 7.53,
+      "fat": 0.099,
+      "satfat": 0.042,
+      "carbs": 1.917,
+      "sugars": 0.018,
+      "fibre": 0.759,
+      "protein": 0.312,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "6cc6eaaf-1f8",
+     "name": "Salt (1 spoon=15g)",
+     "g": 7.5,
+     "mode": "g",
+     "qty": 7.5,
+     "label": "7.5g",
+     "n": {
+      "kcal": 0,
+      "fat": 0,
+      "satfat": 0,
+      "carbs": 0,
+      "sugars": 0,
+      "fibre": 0,
+      "protein": 0,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "7572822a-322",
+     "name": "Chopped Garlic (1 spoon = 20g)",
+     "g": 15,
+     "mode": "g",
+     "qty": 15,
+     "label": "15g",
+     "n": {
+      "kcal": 11.4,
+      "fat": 0,
+      "satfat": 0,
+      "carbs": 1.695,
+      "sugars": 0.105,
+      "fibre": 0,
+      "protein": 0.705,
+      "salt": 0
+     }
+    },
+    {
+     "ing": "4765e180-2e2",
+     "name": "Sundried Tomato Paste M&S",
+     "g": 25,
+     "mode": "g",
+     "qty": 25,
+     "label": "25g",
+     "n": {
+      "kcal": 123,
+      "fat": 11.475,
+      "satfat": 1.225,
+      "carbs": 3.725,
+      "sugars": 2.775,
+      "fibre": 0.95,
+      "protein": 0.75,
+      "salt": 0.613
+     }
+    },
+    {
+     "ing": "44fd553c-622",
+     "name": "Passata Sains",
+     "g": 125,
+     "mode": "g",
+     "qty": 125,
+     "label": "125g",
+     "n": {
+      "kcal": 38.75,
+      "fat": 1,
+      "satfat": 0.5,
+      "carbs": 5.25,
+      "sugars": 4.625,
+      "fibre": 0,
+      "protein": 1.875,
+      "salt": 0.038
+     }
+    },
+    {
+     "ing": "65756920-3bf",
+     "name": "Cream Cheese Philly",
+     "g": 38,
+     "mode": "g",
+     "qty": 38,
+     "label": "38g",
+     "n": {
+      "kcal": 85.88,
+      "fat": 7.98,
+      "satfat": 5.32,
+      "carbs": 1.634,
+      "sugars": 1.634,
+      "fibre": 0,
+      "protein": 2.052,
+      "salt": 0.285
+     }
+    },
+    {
+     "ing": "f9691344-18a",
+     "name": "Parm-reg powder",
+     "g": 10,
+     "mode": "g",
+     "qty": 10,
+     "label": "10g",
+     "n": {
+      "kcal": 40.2,
+      "fat": 2.97,
+      "satfat": 1.96,
+      "carbs": 0,
+      "sugars": 0,
+      "fibre": 0,
+      "protein": 3.24,
+      "salt": 0.163
+     }
+    },
+    {
+     "ing": "7b454b5b-f35",
+     "name": "Spinach M&S",
+     "g": 40,
+     "mode": "g",
+     "qty": 40,
+     "label": "40g",
+     "n": {
+      "kcal": 7.6,
+      "fat": 0.24,
+      "satfat": 0,
+      "carbs": 0,
+      "sugars": 0,
+      "fibre": 0.48,
+      "protein": 1.04,
+      "salt": 0.032
+     }
+    }
+   ]
+  }
+ ]
+}
