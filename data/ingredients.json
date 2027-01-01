@@ -1353,5 +1353,25 @@
    "g": 118
   },
   "updated": "2027-01-01"
+ },
+ {
+  "id": "a7d6b0fc-53f",
+  "name": "Danish Maple Pecan Plait",
+  "base": "g",
+  "per100": {
+   "kcal": 39200,
+   "fat": 2720,
+   "satfat": 1120,
+   "carbs": 3150,
+   "sugars": 940,
+   "fibre": 150,
+   "protein": 450,
+   "salt": 33
+  },
+  "unit": {
+   "name": "Piece",
+   "g": 1
+  },
+  "updated": "2027-01-01"
  }
 ]
